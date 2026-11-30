@@ -1,0 +1,7 @@
+{
+  "name": "Coracle",
+  "website": "https://coracle.social",
+  "repo": "coracle-social/coracle",
+  "play": "social.coracle.app",
+  "note": "Nostr web client (also packaged for Android), by hodlbod. Strong use of the outbox model and web of trust."
+}

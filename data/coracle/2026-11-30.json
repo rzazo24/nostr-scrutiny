@@ -1,0 +1,437 @@
+{
+  "client": "Coracle",
+  "collected": "2026-11-30T22:15:14.130Z",
+  "config": {
+    "name": "Coracle",
+    "website": "https://coracle.social",
+    "repo": "coracle-social/coracle",
+    "play": "social.coracle.app",
+    "note": "Nostr web client (also packaged for Android), by hodlbod. Strong use of the outbox model and web of trust."
+  },
+  "errors": {},
+  "github": {
+    "found": true,
+    "source": "https://github.com/coracle-social/coracle",
+    "license": "MIT",
+    "archived": false,
+    "created": "2022-11-25T16:56:11Z",
+    "lastPush": "2026-11-30T18:21:43Z",
+    "lastCommit": "2026-11-30T18:21:43Z",
+    "latestRelease": {
+      "tag": "0.6.35",
+      "date": "2026-06-16T21:08:59Z",
+      "url": "https://github.com/coracle-social/coracle/releases/tag/0.6.35"
+    },
+    "stars": 367
+  },
+  "nip89": [
+    {
+      "id": "f1e22ad48f7b998591eabeaf0250d7910fc7962f07c098a4ca5f30f85097fb3a",
+      "pubkey": "97c70a44366a6535c145b333f973ea86dfdc2d7a99da618c40c64705ad98e322",
+      "created": "2026-09-16T20:35:24.000Z",
+      "name": "Coracle",
+      "website": "https://coracle.social",
+      "handles": [
+        "0",
+        "1",
+        "3",
+        "4",
+        "7",
+        "20",
+        "1059",
+        "1063",
+        "1111",
+        "9735",
+        "9802",
+        "10000",
+        "30000",
+        "30023",
+        "31890",
+        "31989",
+        "31990",
+        "34550",
+        "35834"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ]
+    }
+  ],
+  "play": {
+    "found": false,
+    "source": "https://play.google.com/store/apps/details?id=social.coracle.app&hl=en&gl=us"
+  },
+  "web": {
+    "source": "https://coracle.social",
+    "finalUrl": "https://coracle.social/",
+    "title": "Feeds",
+    "thirdParty": [
+      {
+        "host": "blossom.ditto.pub",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "blossom.jumble.social",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "blossom.primal.net",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "cdn.nostr.build",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "dufflepud.onrender.com",
+        "requests": 27,
+        "thirdParty": true
+      },
+      {
+        "host": "ephemeral.snowflare.cc",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "i.nostr.build",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "image.nostr.build",
+        "requests": 4,
+        "thirdParty": true
+      },
+      {
+        "host": "nos.lol",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.build",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.wine",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "purplepag.es",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "r2a.primal.net",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "relay.damus.io",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "relay.nsec.app",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "search.nos.today",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "vitorpamplona.com",
+        "requests": 1,
+        "thirdParty": true
+      }
+    ],
+    "websockets": [
+      {
+        "host": "aggr.nostr.land",
+        "thirdParty": true
+      },
+      {
+        "host": "airfry.utxo.one",
+        "thirdParty": true
+      },
+      {
+        "host": "atlas.nostr.land",
+        "thirdParty": true
+      },
+      {
+        "host": "auth.nostr1.com",
+        "thirdParty": true
+      },
+      {
+        "host": "bitcoiner.social",
+        "thirdParty": true
+      },
+      {
+        "host": "canoe.derekross.me",
+        "thirdParty": true
+      },
+      {
+        "host": "canoe.rtard.de",
+        "thirdParty": true
+      },
+      {
+        "host": "feed.zap.cooking",
+        "thirdParty": true
+      },
+      {
+        "host": "filter.nostr.wine",
+        "thirdParty": true
+      },
+      {
+        "host": "greensoul.space",
+        "thirdParty": true
+      },
+      {
+        "host": "haven.dergigi.com",
+        "thirdParty": true
+      },
+      {
+        "host": "hist.nostr.land",
+        "thirdParty": true
+      },
+      {
+        "host": "hivetalk.nostr1.com",
+        "thirdParty": true
+      },
+      {
+        "host": "indexer.coracle.social",
+        "thirdParty": false
+      },
+      {
+        "host": "lightningrelay.com",
+        "thirdParty": true
+      },
+      {
+        "host": "nos.lol",
+        "thirdParty": true
+      },
+      {
+        "host": "nostr-01.yakihonne.com",
+        "thirdParty": true
+      },
+      {
+        "host": "nostr-02.yakihonne.com",
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.bitcoiner.social",
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.cloud.vinney.xyz",
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.einundzwanzig.space",
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.isolabellart.it.com",
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.land",
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.me",
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.mom",
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.oxtr.dev",
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.wine",
+        "thirdParty": true
+      },
+      {
+        "host": "nostrelites.org",
+        "thirdParty": true
+      },
+      {
+        "host": "offchain.pub",
+        "thirdParty": true
+      },
+      {
+        "host": "poster.place",
+        "thirdParty": true
+      },
+      {
+        "host": "premium.primal.net",
+        "thirdParty": true
+      },
+      {
+        "host": "proxy.nostr-relay.app",
+        "thirdParty": true
+      },
+      {
+        "host": "purplepag.es",
+        "thirdParty": true
+      },
+      {
+        "host": "purplerelay.com",
+        "thirdParty": true
+      },
+      {
+        "host": "pyramid.fiatjaf.com",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.azzamo.net",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.cameri.dev",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.current.fyi",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.damus.io",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.dergigi.com",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.ditto.pub",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.highlighter.com",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.jeffg.fyi",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.mleku.dev",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.momostr.pink",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.mostr.pub",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.mptfire.de",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.nos.social",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.nostr.bg",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.nostr.build",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.nostr.net",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.nostr.wirednet.jp",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.nostrplebs.com",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.noswhere.com",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.primal.net",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.snort.social",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.sovbit.host",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.utxo.one",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.wisp.talk",
+        "thirdParty": true
+      },
+      {
+        "host": "wheat.oslim.dev",
+        "thirdParty": true
+      },
+      {
+        "host": "wot.nostr.party",
+        "thirdParty": true
+      },
+      {
+        "host": "wot.utxo.one",
+        "thirdParty": true
+      }
+    ],
+    "firstPartyHosts": [
+      "bucket.coracle.social",
+      "coracle.social",
+      "indexer.coracle.social",
+      "plausible.coracle.social"
+    ],
+    "cookies": [
+      {
+        "name": "__cflb",
+        "domain": "nostr.wine",
+        "thirdParty": true
+      }
+    ],
+    "localStorageKeys": [
+      "Feed.shouldHideReplies",
+      "benchmark",
+      "checked",
+      "feed/promptDismissed",
+      "pubkey",
+      "sessions",
+      "shouldUnwrap",
+      "ui/theme"
+    ],
+    "headers": {
+      "content-security-policy": null,
+      "strict-transport-security": "max-age=63072000",
+      "referrer-policy": null,
+      "permissions-policy": null,
+      "x-frame-options": null
+    }
+  }
+}
