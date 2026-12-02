@@ -6,7 +6,7 @@
 
 ## Who is behind it
 
-- An individual developer, published as **"The Daniel"** on both stores (GitHub account **dmnyc**). No company. On the Chrome Web Store it is declared a **non-trader**, which the store says means EU consumer rights do not apply.
+- An individual developer, published as **"The Daniel"** on both stores (GitHub account **dmnyc**; on Nostr, `daniel@sidecar.top`). No company. On the Chrome Web Store it is declared a **non-trader**, which the store says means EU consumer rights do not apply.
 - **Distribution:** Chrome Web Store (version 1.19.4 of 2026-12-02, **218 users**, 5.0 stars from 3 ratings) and Firefox Add-ons (same version, first listed 2026-07-21, 13 daily users, 1 rating).
 - No NIP-89 app announcement (kind 31990) was found on four large relays.
 
