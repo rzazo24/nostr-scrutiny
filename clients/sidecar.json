@@ -1,0 +1,7 @@
+{
+  "name": "Sidecar",
+  "website": "https://sidecar.top",
+  "repo": "dmnyc/sidecar",
+  "privacyPolicy": "https://sidecar.top/privacy",
+  "note": "Browser extension (Chrome and Firefox): a NIP-07 signer that keeps keys in the browser, encrypted behind a PIN, with a Lightning wallet (NWC), a composer and a livestream player. No NIP-46."
+}
