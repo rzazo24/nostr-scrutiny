@@ -1,0 +1,131 @@
+Skip to content
+Zapstore
+Search help
+⌘K
+Apps
+Developers
+Help
+Sign in
+
+USING ZAPSTORE
+
+Getting started
+Privacy
+Security
+Social
+
+ADVANCED
+
+Publishing apps
+Open catalogs
+Default catalog
+Run your own
+Open protocols
+Privacy
+
+The catalog lives on your phone and is the same for everyone. Your searches and update checks never leave it, so nothing identifies you.
+
+What stays on your phone
+
+Your list of installed apps, your searches in the Android app, and the version comparisons that find updates. None of these are uploaded. The catalog is the same for everyone, so what it holds says nothing about you.
+
+Your phone
+
+Installed apps
+Search terms
+Update checks
+
+Never uploaded
+
+Asks for public catalog data
+
+Zapstore catalog
+
+Apps, releases and their certificates
+
+Downloads the app file
+
+Release source
+
+The developer’s own, or the catalog
+
+Search runs on the phone, with a model that ships inside the app, so it works offline.
+
+What leaves your phone
+Catalog updates. Zapstore asks the catalog relay for what changed since your last update. The request says how far your copy goes and which Zapstore version you run. It does not say which apps you have. The first check after you open Zapstore each day also says it is the first of the day, and whether it is the first of the week or month, so the relay can count how many people use Zapstore. Only Zapstore’s own catalog relay gets this, never a catalog you added. In Direct mode the relay sees your IP address, as with any request, and stores only daily totals. Turn it off with Count this phone in daily usage totals in Settings.
+App downloads. Files come from the developer’s release source, such as GitHub, or from Zapstore’s CDN. Whoever serves the file sees your IP address unless you use Tor or a VPN.
+What you choose to share. Comments, zaps, stacks and reports are public. Tapping Refresh with your web of trust on the install sheet sends one request, signed with your pubkey, to a service that ranks the people you follow.
+Bug reports, if you opt in. Apart from the daily count above, the app sends no telemetry. During setup, Zapstore asks whether to send anonymous bug reports. They stay off unless you say yes.
+Bug reports
+
+When bug reports are on, a crash or logged error is sent as an encrypted message from a one-time key to the Zapstore team. It holds the Zapstore version, the Android version and the error with its stack trace, and no account, device ID or app list. The relay that carries it sees neither who sent it nor what it says. Turn bug reports on or off at any time in Settings.
+
+Using Tor
+
+In Settings, Network is Direct (the default) or Tor. With Tor, every connection Zapstore makes goes through it: catalog updates, relays, downloads and images. If Tor cannot start, Zapstore does not fall back to Direct. Anything tied to your pubkey uses a separate Tor circuit.
+
+Settings with the Tor or Direct network choice
+
+Note
+
+Tor covers Zapstore’s own connections. It does not cover an external Nostr signer app or another app that Zapstore opens.
+
+What our servers and this website record
+
+Privacy
+
+The catalog relay keeps daily counts of catalog updates and requests, with no IP address, country or device information. Zapstore’s own servers do not keep IP addresses in their logs. A download of the Zapstore APK from this website is logged with its time, file and size only.
+
+Search on this website runs on our servers, because a web page cannot hold the whole catalog. Searches are not logged, and each IP address may only make so many per minute. Search in the Android app runs on your phone.
+
+The website counts page views with GoatCounter, which we run ourselves — no page view ever reaches a third party, and our server does not forward your IP address to it. A page view records the path, the referrer, the browser and the screen size.
+
+What an app page says about the app
+
+An app page shows Shares data when the app includes a library that can send analytics, an identifier or a crash report, and Ads when it includes an ad library. The catalog relay reads this from the APK itself, so it does not depend on what the developer says.
+
+Accounts and Social
+
+You need no account to browse, install, or update. To comment, zap, or share stacks, you sign in with your pubkey through a Nostr signer app or a browser extension. Turning Social off in Settings signs you out and removes social features from the app. See Social.
+
+ON THIS PAGE
+
+What stays on your phone
+What leaves your phone
+Bug reports
+Using Tor
+What our servers and this website record
+What an app page says about the app
+Accounts and Social
+Previous
+Getting started
+One app to find, install and update all your other apps, with no account.
+Next
+Security
+Before anything installs, you see who signed it and what it does, and your phone verifies the file.
+Zapstore
+Apps
+Stacks
+Release notes
+Help
+Getting started
+Privacy
+Security
+Social
+Publishing apps
+Open catalogs
+Organization
+About us
+Blog
+Enterprise
+Brand assets
+Terms of Service
+Social
+Nostr
+Twitter
+GitHub
+Signal support
+
+© 2026 Zapstore
+·
+Terms

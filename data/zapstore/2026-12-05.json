@@ -1,0 +1,54 @@
+{
+  "client": "Zapstore",
+  "collected": "2026-12-05T13:47:21.253Z",
+  "config": {
+    "name": "Zapstore",
+    "website": "https://zapstore.dev",
+    "repo": "zapstore/zapstore",
+    "privacyPolicy": "https://zapstore.dev/help/privacy",
+    "note": "App store for Android (degoogled phones): catalog of Nostr events, APKs served over Blossom, signed by developers' Nostr keys. Not on Google Play."
+  },
+  "errors": {},
+  "github": {
+    "found": true,
+    "source": "https://github.com/zapstore/zapstore",
+    "license": null,
+    "archived": false,
+    "created": "2024-02-21T11:13:12Z",
+    "lastPush": "2026-11-18T17:00:43Z",
+    "lastCommit": "2026-11-18T17:00:38Z",
+    "latestRelease": {
+      "tag": "2.0.5",
+      "date": "2026-11-17T21:57:32Z",
+      "url": "https://github.com/zapstore/zapstore/releases/tag/2.0.5"
+    },
+    "stars": 762
+  },
+  "nip89": [],
+  "web": {
+    "source": "https://zapstore.dev",
+    "finalUrl": "https://zapstore.dev/",
+    "title": "Zapstore — The private app store for Android",
+    "thirdParty": [],
+    "websockets": [],
+    "firstPartyHosts": [
+      "zapstore.dev"
+    ],
+    "cookies": [],
+    "localStorageKeys": [],
+    "headers": {
+      "content-security-policy": null,
+      "strict-transport-security": "max-age=63072000; includeSubDomains",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "permissions-policy": "camera=(), microphone=(), geolocation=()",
+      "x-frame-options": "SAMEORIGIN"
+    }
+  },
+  "policy": {
+    "source": "https://zapstore.dev/help/privacy",
+    "status": 200,
+    "stated": null,
+    "chars": 5042,
+    "text": "(see 2026-12-05-privacy.txt)"
+  }
+}

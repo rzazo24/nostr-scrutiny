@@ -1,0 +1,7 @@
+{
+  "name": "Zapstore",
+  "website": "https://zapstore.dev",
+  "repo": "zapstore/zapstore",
+  "privacyPolicy": "https://zapstore.dev/help/privacy",
+  "note": "App store for Android (degoogled phones): catalog of Nostr events, APKs served over Blossom, signed by developers' Nostr keys. Not on Google Play."
+}
