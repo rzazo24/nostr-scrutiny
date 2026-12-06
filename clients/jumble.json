@@ -1,0 +1,6 @@
+{
+  "name": "Jumble",
+  "website": "https://jumble.social",
+  "repo": "CodyTseng/jumble",
+  "note": "Nostr web client focused on relay feeds (jumble.social), also packaged for Android, desktop (Electron) and Flatpak. Runs its own services: api.jumble.social (paid translation), scout.jumble.social (link previews), blossom.jumble.social and a Pomegranate signer operator."
+}

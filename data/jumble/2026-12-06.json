@@ -1,0 +1,59 @@
+{
+  "client": "Jumble",
+  "collected": "2026-12-06T10:37:35.456Z",
+  "config": {
+    "name": "Jumble",
+    "website": "https://jumble.social",
+    "repo": "CodyTseng/jumble",
+    "note": "Nostr web client focused on relay feeds (jumble.social), also packaged for Android, desktop (Electron) and Flatpak. Runs its own services: api.jumble.social (paid translation), scout.jumble.social (link previews), blossom.jumble.social and a Pomegranate signer operator."
+  },
+  "errors": {},
+  "github": {
+    "found": true,
+    "source": "https://github.com/CodyTseng/jumble",
+    "license": "MIT",
+    "archived": false,
+    "created": "2024-10-25T13:31:26Z",
+    "lastPush": "2026-12-05T15:33:59Z",
+    "lastCommit": "2026-12-05T15:33:55Z",
+    "latestRelease": {
+      "tag": "v26.11.2",
+      "date": "2026-11-22T07:02:56Z",
+      "url": "https://github.com/CodyTseng/jumble/releases/tag/v26.11.2"
+    },
+    "stars": 225
+  },
+  "nip89": [],
+  "web": {
+    "source": "https://jumble.social",
+    "finalUrl": "https://jumble.social/",
+    "title": "Jumble",
+    "thirdParty": [
+      {
+        "host": "static.cloudflareinsights.com",
+        "requests": 1,
+        "thirdParty": true
+      }
+    ],
+    "websockets": [],
+    "firstPartyHosts": [
+      "jumble.social"
+    ],
+    "cookies": [],
+    "localStorageKeys": [
+      "i18nextLng",
+      "notificationTabsVersion",
+      "nsfwDisplayPolicy",
+      "relaySets",
+      "showKinds",
+      "showKindsVersion"
+    ],
+    "headers": {
+      "content-security-policy": null,
+      "strict-transport-security": null,
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "permissions-policy": null,
+      "x-frame-options": null
+    }
+  }
+}
