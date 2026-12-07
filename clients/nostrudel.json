@@ -1,0 +1,6 @@
+{
+  "name": "noStrudel",
+  "website": "https://nostrudel.ninja",
+  "repo": "hzrd149/nostrudel",
+  "note": "Nostr web client for exploring the protocol (shows raw events), by hzrd149 (author of Blossom); also packaged for Android/iOS with Capacitor and distributed on Zapstore."
+}

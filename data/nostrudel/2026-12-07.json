@@ -1,0 +1,109 @@
+{
+  "client": "noStrudel",
+  "collected": "2026-12-07T14:17:00.212Z",
+  "config": {
+    "name": "noStrudel",
+    "website": "https://nostrudel.ninja",
+    "repo": "hzrd149/nostrudel",
+    "note": "Nostr web client for exploring the protocol (shows raw events), by hzrd149 (author of Blossom); also packaged for Android/iOS with Capacitor and distributed on Zapstore."
+  },
+  "errors": {},
+  "github": {
+    "found": true,
+    "source": "https://github.com/hzrd149/nostrudel",
+    "license": "MIT",
+    "archived": false,
+    "created": "2022-12-23T20:20:42Z",
+    "lastPush": "2026-12-05T22:35:01Z",
+    "lastCommit": "2026-12-05T22:34:04Z",
+    "latestRelease": null,
+    "stars": 226
+  },
+  "nip89": [
+    {
+      "id": "62a86406bf62edff86c1fc40ed375b30a3568505603d4d701ac51621d7993b78",
+      "pubkey": "266815e0c9210dfa324c6cba3573b14bee49da4209a9456f9484e5106cd408a5",
+      "created": "2025-05-26T20:24:17.000Z",
+      "name": "nostrudel",
+      "website": "https://nostrudel.ninja/",
+      "handles": [
+        "0",
+        "1",
+        "3",
+        "20",
+        "40",
+        "1063",
+        "2003",
+        "10000",
+        "30000",
+        "30001",
+        "30009",
+        "30030",
+        "30311",
+        "30818",
+        "34550",
+        "30023"
+      ],
+      "platforms": [
+        "web",
+        "web",
+        "web",
+        "web",
+        "web"
+      ]
+    }
+  ],
+  "web": {
+    "source": "https://nostrudel.ninja",
+    "finalUrl": "https://nostrudel.ninja/",
+    "title": "noStrudel",
+    "thirdParty": [
+      {
+        "host": "localhost:4869",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "relay.damus.io",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "relay.primal.net",
+        "requests": 1,
+        "thirdParty": true
+      }
+    ],
+    "websockets": [
+      {
+        "host": "localhost:4869",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.damus.io",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.primal.net",
+        "thirdParty": true
+      }
+    ],
+    "firstPartyHosts": [
+      "nostrudel.ninja"
+    ],
+    "cookies": [],
+    "localStorageKeys": [
+      "CapacitorStorage.encryption-salt",
+      "CapacitorStorage.event-cache",
+      "CapacitorStorage.last-updated-social-graph",
+      "chakra-ui-color-mode"
+    ],
+    "headers": {
+      "content-security-policy": null,
+      "strict-transport-security": null,
+      "referrer-policy": null,
+      "permissions-policy": null,
+      "x-frame-options": null
+    }
+  }
+}
