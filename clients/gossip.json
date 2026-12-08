@@ -1,0 +1,5 @@
+{
+  "name": "Gossip",
+  "repo": "mikedilger/gossip",
+  "note": "Desktop Nostr client (Linux, macOS, Windows) written in Rust, by Mike Dilger; follows the outbox model (NIP-65) to read each author from their own relays."
+}

@@ -1,0 +1,26 @@
+{
+  "client": "Gossip",
+  "collected": "2026-12-08T14:34:46.152Z",
+  "config": {
+    "name": "Gossip",
+    "repo": "mikedilger/gossip",
+    "note": "Desktop Nostr client (Linux, macOS, Windows) written in Rust, by Mike Dilger; follows the outbox model (NIP-65) to read each author from their own relays."
+  },
+  "errors": {},
+  "github": {
+    "found": true,
+    "source": "https://github.com/mikedilger/gossip",
+    "license": "NOASSERTION",
+    "archived": false,
+    "created": "2022-11-19T05:30:07Z",
+    "lastPush": "2026-10-17T02:23:42Z",
+    "lastCommit": "2026-10-17T02:23:24Z",
+    "latestRelease": {
+      "tag": "v0.14.0",
+      "date": "2025-03-16T21:51:13Z",
+      "url": "https://github.com/mikedilger/gossip/releases/tag/v0.14.0"
+    },
+    "stars": 888
+  },
+  "nip89": []
+}
