@@ -1,6 +1,6 @@
 # Primal — Nostr Scrutiny fact sheet
 
-*Checked on 2026-10-24 (updated 2026-11-08). Facts and sources only: no score, no verdict.*
+*Checked on 2026-10-24 (updated 2026-12-12: the December web worm). Facts and sources only: no score, no verdict.*
 
 **What it is:** a Nostr client for the web, iPhone and Android, with a hosted wallet and a paid "Premium" tier. [primal.net](https://primal.net)
 
@@ -19,9 +19,17 @@ From its source code:
 - **Web app:** login with a browser extension (NIP-07) or a remote signer (NIP-46) is supported. [Web repository](https://github.com/PrimalHQ/primal-web-app)
 - **Android app:** login with Amber (NIP-55) is supported, and the code includes a remote-signer component. [Android repository](https://github.com/PrimalHQ/primal-android-app)
 
+## Security incident: the web worm (December 2026)
+
+- **What happened:** a note could run code inside primal.net. The web app turned Twitch links into an embedded player, but the check that recognised them was not anchored at the start, so a link of the form `javascript:…//HTTPs://player.twitch.tv/…` passed it and was used as the player's address. Just viewing such a note in the web app ran it. Reported publicly on 2026-12-10 at 02:54 UTC in [issue #253](https://github.com/PrimalHQ/primal-web-app/issues/253); the malicious note quoted there is dated 02:08 UTC the same day, while a tracker linked from Nostr ([BTCforPlebs](https://btcforplebs.com/primal-worm/)) says it had been spreading since 9 December. The downloaded script was hosted on `blossom.primal.net`, Primal's own file server.
+- **What the script did**, according to two analyses posted in the issue (both say they were written with help from an LLM; one is a static reading of the script, never run): it tried to pay the attacker from any wallet reachable through Primal (saved wallet connections, or a browser wallet extension allowed on primal.net), to swap in the attacker's invoice when zapping, to publish the same link from the victim's account (signed with whatever the login allowed: a stored key, a remote signer or an extension), and to send the attacker the wallet connection strings and the private key if it was stored in the browser. [Analysis](https://github.com/PrimalHQ/primal-web-app/issues/253#issuecomment-7577217804)
+- **The fix:** commit `2a5d893` ("Allow only http(s) URLs and the services' own hosts in links and embeds, sanitize zap messages last (#253)"), released as **web 3.0.133**. A Primal developer wrote in the issue at 11:53 UTC on 10 December: "Fix has been released to production. Reload all open Primal tabs." [Commit](https://github.com/PrimalHQ/primal-web-app/commit/2a5d8935abf34e8c6a8d967b1c9705288ca857c1)
+- **Scope, per Primal:** replying on Nostr to a warning, Primal's account wrote: "Should clarify that this is for web only."
+- **Reporting channel:** on 10 December a commenter asked for a security policy and private reporting for the repository. As of 12 December, GitHub's private vulnerability reporting is turned on; there is still no security policy file.
+
 ## Code
 
-- Open source, **MIT** licence, in three repositories: web (last commit 2026-08-13), Android (last push 2026-10-19) and iOS (last push 2026-10-19). No tagged releases.
+- Open source, **MIT** licence, in three repositories: web, Android and iOS. No tagged releases. The web app went from version 3.0.122 (last commit 2026-08-13, when this sheet was first written) to 3.0.133 on 2026-12-10.
 - The Android and iOS repositories were updated the same days as the store versions; the code alone does not prove which commit each build comes from.
 
 ## Privacy: what the policy says
@@ -42,7 +50,7 @@ Opened as a first-time visitor, with nothing clicked, for 8 seconds:
 
 - **One WebSocket connection, to `cache2.primal.net`:** the web app reads Nostr through Primal's own caching service, not directly from relays. That service sees what is asked for and the visitor's IP address.
 - **The browser contacted 35 other sites**, nearly all of them hosting the pictures and videos in the feed (for example `pbs.twimg.com`, `i.nostr.build`, `primaldata.s3.us-east-005.backblazeb2.com`). Each of these sites receives the visitor's IP address.
-- No cookies, 3 entries in the browser's storage, and no security headers such as a Content-Security-Policy.
+- No cookies, 3 entries in the browser's storage, and no security headers such as a Content-Security-Policy (as of 2026-10-24). **As of 2026-12-12 the web app sends a Content-Security-Policy** that only allows scripts from primal.net itself and a short list of named services (Stripe, Google and Apple sign-in, a video player).
 - **Android app:** uses Firebase Cloud Messaging (Google) for push notifications, according to its code.
 
 ## Moderation: what the terms say
@@ -63,6 +71,8 @@ The terms of service (dated **February 19, 2024**) say, among other things: [Ter
 - Which commits the store versions were built from.
 - What `cache2.primal.net` keeps about requests and for how long (the policy does not mention the caching service).
 - The App Store privacy label (Apple's API does not return it).
+- How many accounts the worm reached, and how much was taken: neither Primal nor the issue gives a figure.
+- Whether the mobile apps could be reached the same way, beyond Primal's statement that the problem was web only.
 
 ## Sources
 
@@ -71,4 +81,5 @@ The terms of service (dated **February 19, 2024**) say, among other things: [Ter
 - Repositories: https://github.com/PrimalHQ/primal-web-app, https://github.com/PrimalHQ/primal-android-app, https://github.com/PrimalHQ/primal-ios-app
 - Privacy policy: https://primal.net/privacy (copy of 2026-10-24 in `data/primal/`)
 - Terms of service: https://primal.net/terms (copy of 2026-11-08 in `data/primal/`)
+- Issue #253 and the fix: https://github.com/PrimalHQ/primal-web-app/issues/253, https://github.com/PrimalHQ/primal-web-app/commit/2a5d8935abf34e8c6a8d967b1c9705288ca857c1 (copy of the issue, the fix and the web app's headers as of 2026-12-12 in `data/primal/2026-12-12-incident.json`)
 - Collected data: `data/primal/2026-10-24.json` in the Nostr Scrutiny repository
