@@ -1,0 +1,121 @@
+{
+  "client": "Iris",
+  "collected": "2026-12-12T14:10:32.450Z",
+  "config": {
+    "name": "Iris",
+    "website": "https://social.iris.to",
+    "repo": "irislib/iris-client",
+    "note": "Nostr web client by Martti Malmi (Sirius), part of the 'Iris' toolkit at iris.to (social, chat, market, meet); also built as desktop apps. Has a client-side algorithmic feed."
+  },
+  "errors": {},
+  "github": {
+    "found": true,
+    "source": "https://github.com/irislib/iris-client",
+    "license": "MIT",
+    "archived": false,
+    "created": "2024-10-17T02:36:58Z",
+    "lastPush": "2026-12-12T11:41:18Z",
+    "lastCommit": "2026-12-12T11:41:16Z",
+    "latestRelease": {
+      "tag": "app-v2.3.1",
+      "date": "2025-11-03T15:27:37Z",
+      "url": "https://github.com/irislib/iris-client/releases/tag/app-v2.3.1"
+    },
+    "stars": 68
+  },
+  "nip89": [],
+  "web": {
+    "source": "https://social.iris.to",
+    "finalUrl": "https://social.iris.to/",
+    "title": "iris social",
+    "thirdParty": [
+      {
+        "host": "api.coinbase.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "api.kraken.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "media.gleasonator.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "nos.lol",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "relay.ditto.pub",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "relay.primal.net",
+        "requests": 1,
+        "thirdParty": true
+      }
+    ],
+    "websockets": [
+      {
+        "host": "fips1.iris.to",
+        "thirdParty": false
+      },
+      {
+        "host": "fips2.iris.to",
+        "thirdParty": false
+      },
+      {
+        "host": "nos.lol",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.ditto.pub",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.primal.net",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.snort.social",
+        "thirdParty": true
+      },
+      {
+        "host": "temp.iris.to",
+        "thirdParty": false
+      }
+    ],
+    "firstPartyHosts": [
+      "cdn.iris.to",
+      "imgproxy.iris.to",
+      "login.iris.to",
+      "social.iris.to",
+      "temp.iris.to",
+      "upload.iris.to",
+      "vidproxy.iris.to"
+    ],
+    "cookies": [],
+    "localStorageKeys": [
+      "iris-social:btc-exchange-rates:v1",
+      "iris-social:explore-tags:v1",
+      "iris-social:fips-device-secret",
+      "iris-social:home-feed-seen:v1:guest",
+      "iris-social:home-feed-snapshot:v2::popular:",
+      "iris-social:published-root-events:v1",
+      "iris-social:social-outbox:v1:migrated",
+      "iris-social:social-overlay:v1"
+    ],
+    "headers": {
+      "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://challenges.cloudflare.com; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' https: http: data: blob:; media-src 'self' https: http: blob:; font-src 'self' data:; connect-src 'self' https: http: wss: ws: data: blob:; frame-src https://www.youtube.com https://challenges.cloudflare.com https://login.iris.to; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "permissions-policy": "camera=(self), microphone=(), geolocation=(), payment=(), usb=()",
+      "x-frame-options": "DENY"
+    }
+  }
+}

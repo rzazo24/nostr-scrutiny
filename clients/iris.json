@@ -1,0 +1,6 @@
+{
+  "name": "Iris",
+  "website": "https://social.iris.to",
+  "repo": "irislib/iris-client",
+  "note": "Nostr web client by Martti Malmi (Sirius), part of the 'Iris' toolkit at iris.to (social, chat, market, meet); also built as desktop apps. Has a client-side algorithmic feed."
+}
