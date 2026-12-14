@@ -1,0 +1,7 @@
+{
+  "name": "Alby",
+  "website": "https://getalby.com",
+  "repo": "getAlby/lightning-browser-extension",
+  "privacyPolicy": "https://getalby.com/privacy-policy",
+  "note": "Browser extension (Chrome, Firefox and others) by Alby Inc.: a Lightning wallet companion that also signs Nostr events (NIP-07), keeping the Nostr key in the extension encrypted with the unlock password."
+}

@@ -1,0 +1,95 @@
+{
+  "client": "Alby",
+  "collected": "2026-12-14T11:20:31.757Z",
+  "config": {
+    "name": "Alby",
+    "website": "https://getalby.com",
+    "repo": "getAlby/lightning-browser-extension",
+    "privacyPolicy": "https://getalby.com/privacy-policy",
+    "note": "Browser extension (Chrome, Firefox and others) by Alby Inc.: a Lightning wallet companion that also signs Nostr events (NIP-07), keeping the Nostr key in the extension encrypted with the unlock password."
+  },
+  "errors": {},
+  "github": {
+    "found": true,
+    "source": "https://github.com/getAlby/lightning-browser-extension",
+    "license": "MIT",
+    "archived": false,
+    "created": "2020-12-27T11:11:43Z",
+    "lastPush": "2026-12-04T12:31:22Z",
+    "lastCommit": "2026-10-27T13:46:16Z",
+    "latestRelease": {
+      "tag": "v3.15.1",
+      "date": "2026-10-27T14:39:35Z",
+      "url": "https://github.com/getAlby/lightning-browser-extension/releases/tag/v3.15.1"
+    },
+    "stars": 585
+  },
+  "nip89": [],
+  "web": {
+    "source": "https://getalby.com",
+    "finalUrl": "https://getalby.com/",
+    "title": "Alby — Bitcoin Lightning Wallets & Tools",
+    "thirdParty": [
+      {
+        "host": "api.framer.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "app.framerstatic.com",
+        "requests": 6,
+        "thirdParty": true
+      },
+      {
+        "host": "events.framer.com",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "fonts.gstatic.com",
+        "requests": 4,
+        "thirdParty": true
+      },
+      {
+        "host": "framer.com",
+        "requests": 3,
+        "thirdParty": true
+      },
+      {
+        "host": "framerusercontent.com",
+        "requests": 30,
+        "thirdParty": true
+      },
+      {
+        "host": "plausible.io",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "static.cloudflareinsights.com",
+        "requests": 1,
+        "thirdParty": true
+      }
+    ],
+    "websockets": [],
+    "firstPartyHosts": [
+      "getalby.com"
+    ],
+    "cookies": [],
+    "localStorageKeys": [],
+    "headers": {
+      "content-security-policy": null,
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "referrer-policy": null,
+      "permissions-policy": null,
+      "x-frame-options": null
+    }
+  },
+  "policy": {
+    "source": "https://getalby.com/privacy-policy",
+    "status": 200,
+    "stated": null,
+    "chars": 15817,
+    "text": "(see 2026-12-14-privacy.txt)"
+  }
+}
