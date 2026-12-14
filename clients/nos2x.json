@@ -1,0 +1,5 @@
+{
+  "name": "nos2x",
+  "repo": "fiatjaf/nos2x",
+  "note": "Browser extension (Chromium): the original NIP-07 signer, by fiatjaf. Keeps the private key in the extension and signs for the web apps you allow. A Firefox fork, nos2x-fox, is maintained by someone else."
+}

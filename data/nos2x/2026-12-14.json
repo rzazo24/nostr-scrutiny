@@ -1,0 +1,22 @@
+{
+  "client": "nos2x",
+  "collected": "2026-12-14T11:18:36.687Z",
+  "config": {
+    "name": "nos2x",
+    "repo": "fiatjaf/nos2x",
+    "note": "Browser extension (Chromium): the original NIP-07 signer, by fiatjaf. Keeps the private key in the extension and signs for the web apps you allow. A Firefox fork, nos2x-fox, is maintained by someone else."
+  },
+  "errors": {},
+  "github": {
+    "found": true,
+    "source": "https://github.com/fiatjaf/nos2x",
+    "license": null,
+    "archived": false,
+    "created": "2022-01-10T00:29:10Z",
+    "lastPush": "2026-03-21T23:20:09Z",
+    "lastCommit": "2026-03-21T23:20:09Z",
+    "latestRelease": null,
+    "stars": 401
+  },
+  "nip89": []
+}
