@@ -1,0 +1,26 @@
+{
+  "client": "Notedeck",
+  "collected": "2026-12-16T12:30:41.858Z",
+  "config": {
+    "name": "Notedeck",
+    "repo": "damus-io/notedeck",
+    "note": "Multi-column Nostr client for desktop (Linux, macOS, Windows) and Android, written in Rust by the Damus team (William Casarin); includes 'Dave', an AI assistant, and a self-updater that reads signed releases from Nostr (NIP-82)."
+  },
+  "errors": {},
+  "github": {
+    "found": true,
+    "source": "https://github.com/damus-io/notedeck",
+    "license": "NOASSERTION",
+    "archived": false,
+    "created": "2023-07-06T15:39:47Z",
+    "lastPush": "2026-12-10T12:02:48Z",
+    "lastCommit": "2026-12-10T12:02:19Z",
+    "latestRelease": {
+      "tag": "v0.4.0",
+      "date": "2025-05-05T21:03:00Z",
+      "url": "https://github.com/damus-io/notedeck/releases/tag/v0.4.0"
+    },
+    "stars": 317
+  },
+  "nip89": []
+}
