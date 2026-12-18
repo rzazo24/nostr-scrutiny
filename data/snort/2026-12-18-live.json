@@ -1,0 +1,53 @@
+{
+ "collected": "2026-12-18",
+ "note": "Checked by hand with plain HTTP requests: the automated browser of the collector got a Cloudflare challenge page instead of the app.",
+ "liveVersion": "7634ded",
+ "headers": {
+  "onion-location": "http://fhgr6kt7ykqur4jzwxm7cu5xmpoyk3dcemqx6h2d5ckir5vvcaogznqd.onion",
+  "cross-origin-opener-policy": "same-origin",
+  "content-security-policy": "default-src 'self'; manifest-src *; child-src 'none'; worker-src 'self'; frame-src youtube.com www.youtube.com https://platform.twitter.com https://embed.tidal.com https://w.soundcloud.com https://www.mixcloud.com https://open.spotify.com https://player.twitch.tv https://embed.music.apple.com https://embed.wavlake.com https://play.3speak.tv https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; connect-src *; img-src * data: blob:; font-src 'self'; media-src * blob:; script-src 'self' 'wasm-unsafe-eval' https://platform.twitter.com https://embed.tidal.com https://challenges.cloudflare.com",
+  "server": "cloudflare"
+ },
+ "securityHeadersAbsent": [
+  "strict-transport-security",
+  "referrer-policy",
+  "permissions-policy"
+ ],
+ "liveScripts": {
+  "api/v1/translate": [
+   "SnortApi-Ct8yog7A.js"
+  ],
+  "autoTranslate:!0": [
+   "Cache-D-qFbTSC.js"
+  ],
+  "telemetry:!0": [
+   "Cache-D-qFbTSC.js"
+  ],
+  "imgProxyConfig:void 0": [
+   "Cache-D-qFbTSC.js"
+  ],
+  "pa.v0l.io/api/event": [
+   "Cache-D-qFbTSC.js"
+  ]
+ },
+ "privacyPolicy": {
+  "link": "https://snort.social/privacy redirects to https://data.v0l.io/snort_privacy.html",
+  "dns": "data.v0l.io: NXDOMAIN (1.1.1.1, 2026-12-18)",
+  "archivedCopy": "https://web.archive.org/web/20250126104346/https://data.v0l.io/snort_privacy.html (saved as privacy-archived-2025-01-26.html)"
+ },
+ "analyticsHost": {
+  "host": "pa.v0l.io",
+  "tlsCertificate": "CN=Kubernetes Ingress Controller Fake Certificate, self-issued, SAN ingress.local, notBefore 2026-12-14"
+ },
+ "release": {
+  "tag": "v0.5.6",
+  "date": "2026-11-16",
+  "assets": [
+   "snort-arm64-v8a-v0.5.6.apk",
+   "snort-armeabi-v7a-v0.5.6.apk",
+   "snort-universal-v0.5.6.apk",
+   "snort-v0.5.6.aab",
+   "snort-x86_64-v0.5.6.apk"
+  ]
+ }
+}
