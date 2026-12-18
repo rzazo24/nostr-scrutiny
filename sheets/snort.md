@@ -41,7 +41,8 @@ All of these were also found in the scripts snort.social serves.
 ## Privacy: what the website does
 
 - **The site is behind Cloudflare**, which showed the automated browser a challenge page instead of the app, so the page's own traffic could not be observed. A plain request gets the app.
-- **Security headers:** a Content-Security-Policy that limits scripts to the site, Cloudflare's challenge and two embeds, but lets the page connect to and load images from anywhere (`connect-src *`, `img-src *`); `Cross-Origin-Opener-Policy`. **No HSTS, referrer policy or permissions policy.**
+- **Security headers:** a Content-Security-Policy that limits scripts to the site, Cloudflare's challenge and two embed hosts (`platform.twitter.com`, `embed.tidal.com`), but lets the page connect to and load images from anywhere (`connect-src *`, `img-src *`); `Cross-Origin-Opener-Policy`. **No HSTS, referrer policy or permissions policy.** Snort's code loads no scripts from the two embed hosts (Tidal is shown as an iframe), so those allowances are not used by the app itself.
+- **Cloudflare's network error reports (NEL):** the site sends `nel` and `report-to` headers, so browsers that support them (Chromium-based ones) report failed connections to the site to `a.nel.cloudflare.com` for a week. Successful loads are not reported (`success_fraction` 0). Snort's metrics setting does not cover this.
 
 ## Privacy: what the policy says
 
