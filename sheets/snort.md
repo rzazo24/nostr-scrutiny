@@ -15,7 +15,7 @@
 - **Ways in** offered by the sign-in page: a browser extension (NIP-07), a remote signer (NIP-46, `bunker://`), a pasted private key, or a key generated in the app. The README also lists Android signers (NIP-55); the code has one, but the sign-in page does not offer it.
 - **A pasted or generated key is kept unencrypted** in the browser's storage (`sessions`, as `raw`). [sign-in.tsx](https://github.com/v0l/snort/blob/7634ded/packages/app/src/Pages/onboarding/sign-in.tsx), [pin-encrypted.ts](https://github.com/v0l/snort/blob/7634ded/packages/system/src/encryption/pin-encrypted.ts), [MultiAccountStore.ts](https://github.com/v0l/snort/blob/7634ded/packages/app/src/Utils/Login/MultiAccountStore.ts)
 - **The code has a PIN-encrypted format** (scrypt with 2^20 cost, XChaCha20 and an HMAC; PIN of at least 4 characters), and the app asks for the PIN when a session is stored that way. **No place in the app was found where a new key gets encrypted with a PIN:** sign-up and sign-in both store it unencrypted. [PinPrompt.tsx](https://github.com/v0l/snort/blob/7634ded/packages/app/src/Components/PinPrompt/PinPrompt.tsx)
-- **With a remote signer**, the app asks for: encrypting and decrypting NIP-04 messages, and signing kinds 0, 1, 3, 4, 6, 7 and 30078.
+- **With a remote signer**, the app asks for: encrypting and decrypting NIP-04 messages (old-style direct messages, so it can read them), and signing kinds 0 (profile), 1 (notes), 3 (follow list), 4 (old-style direct messages), 6 (reposts), 7 (reactions) and 30078 (app data).
 
 ## AI assistant
 
