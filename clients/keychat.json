@@ -1,0 +1,9 @@
+{
+  "name": "Keychat",
+  "website": "https://www.keychat.io",
+  "appStore": "6447493752",
+  "play": "com.keychat.io",
+  "repo": "keychat-io/keychat-app",
+  "privacyPolicy": "https://www.keychat.io/assets/privacy.html",
+  "note": "Messenger on Nostr relays using the Signal protocol (and MLS for groups), with a Bitcoin/ecash wallet and mini apps; for iPhone, Android, macOS, Windows and Linux. Calls itself a 'super app for humans and agents'."
+}

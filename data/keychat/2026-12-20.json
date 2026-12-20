@@ -1,0 +1,137 @@
+{
+  "client": "Keychat",
+  "collected": "2026-12-20T12:31:32.176Z",
+  "config": {
+    "name": "Keychat",
+    "website": "https://www.keychat.io",
+    "appStore": "6447493752",
+    "play": "com.keychat.io",
+    "repo": "keychat-io/keychat-app",
+    "privacyPolicy": "https://www.keychat.io/assets/privacy.html",
+    "note": "Messenger on Nostr relays using the Signal protocol (and MLS for groups), with a Bitcoin/ecash wallet and mini apps; for iPhone, Android, macOS, Windows and Linux. Calls itself a 'super app for humans and agents'."
+  },
+  "errors": {},
+  "appStore": {
+    "found": true,
+    "source": "https://apps.apple.com/us/app/keychat-io/id6447493752?uo=4",
+    "name": "keychat.io",
+    "seller": "KEYME PTE. LTD.",
+    "developer": "KEYME PTE. LTD.",
+    "sellerUrl": null,
+    "version": "1.41.3+6515",
+    "versionDate": "2026-05-23T05:22:12Z",
+    "firstRelease": "2025-04-23T07:00:00Z",
+    "rating": 5,
+    "ratings": 2
+  },
+  "github": {
+    "found": true,
+    "source": "https://github.com/keychat-io/keychat-app",
+    "license": "AGPL-3.0",
+    "archived": false,
+    "created": "2024-07-17T10:39:46Z",
+    "lastPush": "2026-07-23T04:23:13Z",
+    "lastCommit": "2026-07-23T04:23:13Z",
+    "latestRelease": {
+      "tag": "v1.41.1+6513",
+      "date": "2026-05-19T07:40:13Z",
+      "url": "https://github.com/keychat-io/keychat-app/releases/tag/v1.41.1%2B6513"
+    },
+    "stars": 100
+  },
+  "nip89": [],
+  "play": {
+    "found": true,
+    "source": "https://play.google.com/store/apps/details?id=com.keychat.io&hl=en&gl=us",
+    "name": "google_logo Play",
+    "developer": "KEYME",
+    "updated": "Jul 23, 2026",
+    "legalName": "KEYME PTE. LTD.",
+    "email": "keychat222@gmail.com",
+    "address": "24 Sin Ming Lane #06-9\n#06-97 Midview City\nSingapore 573970",
+    "phone": "+65 8204 7586",
+    "privacyPolicy": "https://www.keychat.io/assets/privacy.html",
+    "dataSafety": {
+      "source": "https://play.google.com/store/apps/datasafety?id=com.keychat.io&hl=en&gl=us",
+      "text": [
+        "google_logo Play",
+        "Games",
+        "Apps",
+        "Movies & TV",
+        "Books",
+        "Kids",
+        "Shop devices",
+        "search",
+        "help_outline",
+        "Keychat",
+        "KEYME",
+        "privacy_tip",
+        "The developer has provided this information about how this app collects, shares, and handles your data",
+        "Data safety",
+        "The developer says that this app doesn't collect or share any user data. Learn more about data safety",
+        "No data shared with third parties",
+        "The developer says this app doesn't share user data with other companies or organizations. Learn more about how developers declare sharing.",
+        "No data collected",
+        "The developer says this app doesn’t collect user data",
+        "Google Play",
+        "Play Pass",
+        "Play Points",
+        "Gift cards",
+        "Shop devices",
+        "Redeem",
+        "Refund policy",
+        "Kids & family",
+        "Parent Guide",
+        "Family sharing",
+        "Terms of Service",
+        "Privacy",
+        "About Google Play",
+        "Developers",
+        "Google Store",
+        "United States (English)"
+      ]
+    }
+  },
+  "web": {
+    "source": "https://www.keychat.io",
+    "finalUrl": "https://www.keychat.io/",
+    "title": "Keychat - Super App for Humans and Agents. | Sovereign IDs, Bitcoin Wallet, Secure Chat, Mini Apps — all in Keychat.",
+    "thirdParty": [
+      {
+        "host": "cdn.jsdelivr.net",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "fonts.googleapis.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "fonts.gstatic.com",
+        "requests": 1,
+        "thirdParty": true
+      }
+    ],
+    "websockets": [],
+    "firstPartyHosts": [
+      "www.keychat.io"
+    ],
+    "cookies": [],
+    "localStorageKeys": [],
+    "headers": {
+      "content-security-policy": null,
+      "strict-transport-security": "max-age=63072000",
+      "referrer-policy": null,
+      "permissions-policy": null,
+      "x-frame-options": "DENY"
+    }
+  },
+  "policy": {
+    "source": "https://www.keychat.io/assets/privacy.html",
+    "status": 200,
+    "stated": null,
+    "chars": 3386,
+    "text": "(see 2026-12-20-privacy.txt)"
+  }
+}

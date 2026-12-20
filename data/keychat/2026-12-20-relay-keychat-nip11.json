@@ -1,0 +1,63 @@
+{
+  "id": "wss://relay.keychat.io",
+  "name": "keychat-relay",
+  "description": "Keychat relay. Paid events require 1 stamp; 1 sat = 10 stamp.",
+  "supported_nips": [
+    1,
+    2,
+    9,
+    11,
+    12,
+    15,
+    16,
+    20,
+    22,
+    33,
+    40
+  ],
+  "software": "https://git.sr.ht/~gheartsfield/nostr-rs-relay",
+  "version": "0.9.0",
+  "limitation": {
+    "payment_required": true,
+    "restricted_writes": true
+  },
+  "fees": {
+    "publication": [
+      {
+        "amount": 1,
+        "unit": "sat",
+        "method": {
+          "Cashu": {
+            "mints": [
+              "https://mint.keychat.io/"
+            ]
+          }
+        },
+        "kinds": [
+          4,
+          1059
+        ]
+      },
+      {
+        "amount": 1,
+        "unit": "stamp",
+        "method": {
+          "Cashu": {
+            "mints": [
+              "https://stamp.keychat.io/"
+            ]
+          }
+        },
+        "kinds": [
+          4,
+          1059
+        ]
+      }
+    ]
+  },
+  "stamp": {
+    "mint": "https://stamp.keychat.io/",
+    "unit": "stamp",
+    "stamps_per_sat": 10
+  }
+}
