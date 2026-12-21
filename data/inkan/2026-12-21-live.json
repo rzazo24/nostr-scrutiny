@@ -23,5 +23,21 @@
   "etherscan": "Source Code Verified, Exact Match; name Inkan; solc 0.8.27; optimization 200; license None; created about 212 days before 2026-12-21; no proxy; no owner/admin functions in ABI; functions createDelegationEvent, createRevocationEvent, createPermanentInvalidationEvent, createRevocationEventFollowedByDelegationEvent; no audit submitted"
  },
  "aiSearch": "Privacy notice 4.3: Model Provider Deep Infra Inc. (Delaware), model DeepSeek-V4.1-Flash",
- "terms": "Governing law California; courts in San Francisco; operator not named (\"the operator of www.inkan.cc\")"
+ "terms": "Governing law California; courts in San Francisco; operator not named (\"the operator of www.inkan.cc\")",
+ "update": {
+  "date": "2026-12-21",
+  "build": "98af6bc",
+  "script": "assets/main-Bck0N1-S.js",
+  "signerTypes": [
+   "nip-07",
+   "bunker",
+   "npub"
+  ],
+  "removed": [
+   "nsec",
+   "ncryptsec",
+   "browser-nsec login and password prompt"
+  ],
+  "remainingNsecMention": "Nostr Wallet Connect library decoding a wallet secret, not sign-in"
+ }
 }

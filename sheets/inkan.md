@@ -11,7 +11,7 @@
 
 ## Your keys
 
-- **Ways in** (Jumble's): a browser extension (NIP-07), a remote signer (NIP-46), a pasted private key, or a password-locked key (NIP-49). **A pasted key without a password is kept as is** in the browser's storage (`accounts`); the login screen recommends a password and says private-key login "is insecure". Creating a plain new account is switched off in this build.
+- **Ways in:** a browser extension (NIP-07), a remote signer (NIP-46), or a public key alone to read. **A private key cannot be pasted in:** the build checked first (`7b8b8a0`) still had Jumble's pasted-key login in its script, kept unencrypted unless a password was set, though nothing led to it; the author removed it on 2026-12-21 after this sheet, and the build served now (`98af6bc`) has none of it. Creating a plain new account is switched off.
 - **Inkan identities** are made with a **Management Utility** meant to run on an offline computer: it produces a master key, intermediate keys and a signing key, and only the signing key goes to the online browser. The site also offers a **"toy identity"** generated in the browser, which the app itself says to "treat as already compromised" and use only to try Inkan.
 - Recording a delegation on Ethereum costs a transaction fee. The operator offers to pay it ("sponsored" transactions) on request, reviewed by hand.
 
@@ -22,7 +22,7 @@
 
 ## Code
 
-- **No public code repository.** The app's About page says it "is based on the open-source project Jumble, which is licensed under the MIT License"; no licence for Inkan's own code was found. The site serves version **0.0.2** (build `7b8b8a0`), so the facts here come from the scripts it serves. Downloadable "Experimental Software" (the Management Utility and related scripts) is offered from the site.
+- **No public code repository.** The app's About page says it "is based on the open-source project Jumble, which is licensed under the MIT License"; no licence for Inkan's own code was found. The site serves version **0.0.2** (build `7b8b8a0` when checked, `98af6bc` after the change above), so the facts here come from the scripts it serves. Downloadable "Experimental Software" (the Management Utility and related scripts) is offered from the site.
 - **No analytics or crash-reporting library** was found in the served script.
 - **No security audit was found**, for the app or the contract.
 
@@ -53,7 +53,7 @@ The privacy notice (effective **2026-09-30**) is shown inside the app, under Set
 
 ## Sources
 
-- Website: https://www.inkan.cc (visited 2026-12-21); its main script `assets/main-Cdzekw3y.js` (About text, terms, privacy notice, settings, account storage)
+- Website: https://www.inkan.cc (visited 2026-12-21); its main script `assets/main-Cdzekw3y.js` (About text, terms, privacy notice, settings, account storage), and `assets/main-Bck0N1-S.js` (build `98af6bc`, sign-in types)
 - Etherscan: https://etherscan.io/address/0x385C0A272b1f44687cb360557b25827bD7CdB7eb (visited 2026-12-21)
 - NIP proposal: https://github.com/nostr-protocol/nips/pull/2578
 - Privacy notice text extracted from the script: `data/inkan/2026-12-21-privacy-notice.txt`
