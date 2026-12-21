@@ -1,0 +1,5 @@
+{
+  "name": "Inkan",
+  "website": "https://www.inkan.cc",
+  "note": "Nostr web client whose identities can rotate keys: delegations recorded in an Ethereum contract, events stamped with OpenTimestamps. Proposed as a NIP (nostr-protocol/nips PR #2578). Its author has no public GitHub account."
+}

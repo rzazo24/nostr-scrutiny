@@ -1,0 +1,47 @@
+{
+  "client": "Inkan",
+  "collected": "2026-12-21T10:54:50.399Z",
+  "config": {
+    "name": "Inkan",
+    "website": "https://www.inkan.cc",
+    "note": "Nostr web client whose identities can rotate keys: delegations recorded in an Ethereum contract, events stamped with OpenTimestamps. Proposed as a NIP (nostr-protocol/nips PR #2578). Its author has no public GitHub account."
+  },
+  "errors": {},
+  "nip89": [],
+  "web": {
+    "source": "https://www.inkan.cc",
+    "finalUrl": "https://www.inkan.cc/",
+    "title": "Inkan",
+    "thirdParty": [
+      {
+        "host": "blockstream.info",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "mempool.space",
+        "requests": 2,
+        "thirdParty": true
+      }
+    ],
+    "websockets": [],
+    "firstPartyHosts": [
+      "www.inkan.cc"
+    ],
+    "cookies": [],
+    "localStorageKeys": [
+      "i18nextLng",
+      "nsfwDisplayPolicy",
+      "relaySets",
+      "showKinds",
+      "showKindsVersion"
+    ],
+    "headers": {
+      "content-security-policy": null,
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "permissions-policy": null,
+      "x-frame-options": "DENY"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+ "collected": "2026-12-21",
+ "note": "No public repository: facts read from the scripts www.inkan.cc serves (main-Cdzekw3y.js).",
+ "bundle": {
+  "APP_VERSION": "0.0.2",
+  "GIT_COMMIT": "7b8b8a0",
+  "basedOn": "Jumble (github.com/CodyTseng/jumble), MIT, per the app's About text"
+ },
+ "services": {
+  "VITE_ADMIN_SERVER_URL": "https://admin.inkan.cc",
+  "VITE_ASSAYER_GATEWAY_URL": "https://ai.inkan.cc",
+  "VITE_HUB_BASE_URL": "https://hub.inkan.cc",
+  "VITE_ETH_RPC_URL": "https://public-eth.nownodes.io/",
+  "VITE_ETH_FALLBACK_RPC_URLS": "https://eth.api.onfinality.io/public,https://ethereum-rpc.publicnode.com",
+  "VITE_OTS_HEADER_SOURCES": "https://mempool.space/api,https://blockstream.info/api",
+  "trustScoreServerUrl": "https://fayan.jumble.social",
+  "faviconUrlTemplate": "https://{hostname}/favicon.ico",
+  "inkanRelay": "wss://relay.inkan.cc"
+ },
+ "accountStorage": "localStorage 'accounts': signerType 'nsec' keeps the nsec as is; 'ncryptsec' (password) keeps NIP-49 ciphertext",
+ "contract": {
+  "address": "0x385C0A272b1f44687cb360557b25827bD7CdB7eb",
+  "etherscan": "Source Code Verified, Exact Match; name Inkan; solc 0.8.27; optimization 200; license None; created about 212 days before 2026-12-21; no proxy; no owner/admin functions in ABI; functions createDelegationEvent, createRevocationEvent, createPermanentInvalidationEvent, createRevocationEventFollowedByDelegationEvent; no audit submitted"
+ },
+ "aiSearch": "Privacy notice 4.3: Model Provider Deep Infra Inc. (Delaware), model DeepSeek-V4.1-Flash",
+ "terms": "Governing law California; courts in San Francisco; operator not named (\"the operator of www.inkan.cc\")"
+}
