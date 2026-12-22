@@ -58,3 +58,9 @@ test('new versions are listed apart', () => {
   const r = changes(snapshot({ github: { found: true, latestRelease: { tag: 'v1' } } }), snapshot({ github: { found: true, latestRelease: { tag: 'v2' } } }))
   assert.deepEqual(r, { changes: [], versions: ['GitHub v1 → v2'], hosts: [] })
 })
+
+test('website: the ad hosts of a YouTube player in the feed are not the site\'s', () => {
+  const visit = (...hosts) => snapshot({ web: web({ thirdParty: hosts.map((host) => ({ host, thirdParty: true })) }) })
+  assert.deepEqual(changes(visit(), visit('www.youtube.com', 'static.doubleclick.net')).changes, [])
+  assert.deepEqual(changes(visit(), visit('static.doubleclick.net')).changes.map((c) => c.what), ['Website: contacts static.doubleclick.net, new'])
+})

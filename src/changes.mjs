@@ -15,6 +15,9 @@ function declaration(text = []) {
   return (end < 0 ? t : t.slice(0, end)).filter((l) => !PLAY_ICON.test(l))
 }
 
+// A YouTube video in the feed brings Google's ad hosts inside its own player, and is gone with the next note.
+const outsidePlayers = (list) => list.some((h) => /(^|\.)youtube(-nocookie)?\.com$/.test(h)) ? list.filter((h) => !/(^|\.)doubleclick\.net$/.test(h)) : list
+
 /** Turns what the sources return (or a data/<client>/<date>.json) into the few fields that are compared. */
 export function snapshot({ appStore, play, github, web, policy }, policyText = policy?.text) {
   const hosts = (list) => (list ?? []).filter((h) => h.thirdParty).map((h) => h.host)
@@ -24,7 +27,7 @@ export function snapshot({ appStore, play, github, web, policy }, policyText = p
     github: github ? { found: github.found, license: github.license ?? null, archived: github.archived ?? false, release: github.latestRelease?.tag ?? null } : null,
     web: web && !CHALLENGE.test(web.title ?? '') && !(web.status >= 400) ? {
       site: new URL(web.finalUrl).host,
-      hosts: [...new Set([...hosts(web.thirdParty), ...hosts(web.websockets)])].sort(),
+      hosts: outsidePlayers([...new Set([...hosts(web.thirdParty), ...hosts(web.websockets)])].sort()),
       cookies: [...new Set((web.cookies ?? []).filter((c) => !c.thirdParty).map((c) => c.name))].sort(), // the site's own; the others come with their host
       headers: Object.fromEntries(Object.entries(web.headers ?? {}).map(([k, v]) => [k, steady(v)])),
     } : null,
