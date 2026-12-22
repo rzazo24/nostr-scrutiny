@@ -19,6 +19,7 @@ export async function web(browser, url, waitMs = 8000) {
     const all = [...hosts].map(([host, n]) => ({ host, requests: n, thirdParty: site(host) !== own }))
     return {
       source: url,
+      status: res?.status() ?? null,
       finalUrl: page.url(),
       title: await page.title(),
       thirdParty: all.filter((h) => h.thirdParty).sort((a, b) => a.host.localeCompare(b.host)),

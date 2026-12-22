@@ -1,0 +1,10 @@
+[Unit]
+Description=Nostr Scrutiny watch, Mondays
+
+[Timer]
+OnCalendar=Mon *-*-* 06:17 UTC
+RandomizedDelaySec=600
+Persistent=true
+
+[Install]
+WantedBy=timers.target

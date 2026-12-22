@@ -27,7 +27,7 @@ try {
   if (cfg.play) await step('play', () => play(browser, cfg.play))
   if (cfg.website) await step('web', () => web(browser, cfg.website))
   const policyUrl = cfg.privacyPolicy ?? out.play?.privacyPolicy
-  if (policyUrl) await step('policy', () => policy(browser, policyUrl))
+  if (policyUrl) await step('policy', () => policy(browser, policyUrl, cfg.policySelector))
 } finally { await browser.close() }
 
 const dir = new URL(`../data/${id}/`, import.meta.url)

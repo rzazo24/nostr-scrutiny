@@ -19,7 +19,8 @@ export async function play(browser, id) {
   try {
     const listing = `https://play.google.com/store/apps/details?id=${encodeURIComponent(id)}&hl=en&gl=us`
     const res = await page.goto(listing, { waitUntil: 'networkidle', timeout: 45000 })
-    if (!res || res.status() >= 400) return { found: false, source: listing }
+    if (res?.status() === 404) return { found: false, source: listing }
+    if (!res || res.status() >= 400) throw new Error(`Google Play answered ${res?.status() ?? 'nothing'}`)
     const text = lines(await page.locator('body').innerText())
     const after = (label, n = 1) => { const i = text.findIndex((l) => l === label); return i >= 0 ? text.slice(i + 1, i + 1 + n) : [] }
     const html = await page.content()

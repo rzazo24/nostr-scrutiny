@@ -1,0 +1,10 @@
+[Unit]
+Description=Nostr Scrutiny: look for changes that may make a fact sheet out of date
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/proyectos/nostr-scrutiny
+ExecStart=/usr/bin/env node src/watch.mjs
+Nice=10
+TimeoutStartSec=40min

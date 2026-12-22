@@ -40,6 +40,7 @@ Adding a client: [CONTRIBUTING.md](CONTRIBUTING.md). Something wrong or out of d
 npm install
 npx playwright install chromium   # once, for the collectors
 npm run collect quill             # gather data for one client
+npm run watch                     # what changed since the last time and may need a sheet checked (a report; edits nothing)
 npm test                          # sheets follow the method; the site builds clean
 npm run build                     # the site, in site/
 ./scripts/deploy.sh <path-to-relay-repo> scrutiny.hivescope.xyz   # publish through the relay's Caddy
@@ -53,6 +54,7 @@ The site is plain HTML and one stylesheet: no scripts, no cookies and nothing lo
 | --- | --- |
 | `clients/` | where to look, per client |
 | `src/collect.mjs`, `src/sources/` | the collectors (App Store, Google Play, GitHub, web app, privacy policy, NIP-89) |
+| `src/watch.mjs`, `src/changes.mjs` | the weekly look: `npm run watch` compares every client with the last time and writes a report of what may need its sheet checked by hand (it never edits a sheet); `deploy/scrutiny-watch.*` runs it on Mondays |
 | `data/` | what was collected, dated |
 | `sheets/` | the fact sheets |
 | `scripts/build.mjs`, `web/` | the static site |

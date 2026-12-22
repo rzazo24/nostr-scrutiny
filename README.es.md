@@ -40,6 +40,7 @@ Añadir un cliente: [CONTRIBUTING.md](CONTRIBUTING.md) (en inglés). Si algo est
 npm install
 npx playwright install chromium   # una vez, para los recolectores
 npm run collect quill             # reunir datos de un cliente
+npm run watch                     # qué ha cambiado desde la última vez y puede obligar a revisar una ficha (informe; no edita nada)
 npm test                          # las fichas siguen el método; la web se construye limpia
 npm run build                     # la web, en site/
 ./scripts/deploy.sh <ruta-al-repo-del-relé> scrutiny.hivescope.xyz   # publicar con el Caddy del relé
