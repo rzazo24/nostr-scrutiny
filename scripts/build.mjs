@@ -1,12 +1,13 @@
 // Builds the static site in site/: an index of the fact sheets and one page per sheet, from sheets/*.md. Plain HTML and one stylesheet:
 // no scripts, no fonts, nothing loaded from anywhere else (the site practises what the sheets look for).
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, copyFileSync, rmSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, copyFileSync, cpSync, rmSync } from 'node:fs'
 import { marked } from 'marked'
 
 const out = new URL('../site/', import.meta.url)
 rmSync(out, { recursive: true, force: true }); mkdirSync(out, { recursive: true })
 copyFileSync(new URL('../web/style.css', import.meta.url), new URL('style.css', out))
 copyFileSync(new URL('../web/icon.svg', import.meta.url), new URL('icon.svg', out))
+cpSync(new URL('../web/lists', import.meta.url), new URL('lists', out), { recursive: true }) // key lists linked from notes, not from the index
 
 // every link to another site opens without telling it where the reader came from (the server's Referrer-Policy says the same)
 const withRel = (html) => html.replace(/<a href="http/g, '<a rel="noopener noreferrer" href="http')
