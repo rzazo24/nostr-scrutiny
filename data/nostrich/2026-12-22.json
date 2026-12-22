@@ -1,0 +1,447 @@
+{
+  "client": "Nostrich",
+  "collected": "2026-12-22T01:44:04.407Z",
+  "config": {
+    "name": "Nostrich",
+    "website": "https://nostrich.org",
+    "play": "org.nostrich.app",
+    "repo": "nostrichOS/nostrich-client",
+    "privacyPolicy": "https://nostrich.org/privacy",
+    "appStore": "6807898323",
+    "policySelector": "main"
+  },
+  "errors": {},
+  "appStore": {
+    "found": true,
+    "source": "https://apps.apple.com/us/app/nostrich-nostr-client/id6807898323?uo=4",
+    "name": "Nostrich: Nostr Client",
+    "seller": "RHXO Technology, LLC",
+    "developer": "RHXO Technology",
+    "sellerUrl": "https://nostrich.org",
+    "version": "1.2.5",
+    "versionDate": "2026-11-08T23:13:55Z",
+    "firstRelease": "2026-09-23T07:00:00Z",
+    "rating": 5,
+    "ratings": 3
+  },
+  "github": {
+    "found": true,
+    "source": "https://github.com/nostrichOS/nostrich-client",
+    "license": "MIT",
+    "archived": false,
+    "created": "2026-09-23T04:22:53Z",
+    "lastPush": "2026-11-03T13:21:28Z",
+    "lastCommit": "2026-11-03T13:21:26Z",
+    "latestRelease": null,
+    "stars": 13
+  },
+  "nip89": [],
+  "play": {
+    "found": true,
+    "source": "https://play.google.com/store/apps/details?id=org.nostrich.app&hl=en&gl=us",
+    "name": "google_logo Play",
+    "developer": "RHXO Technology",
+    "updated": "Nov 8, 2026",
+    "legalName": "RHXO TECHNOLOGY LLC",
+    "email": "info@rhxo.com",
+    "address": "35 Hudson St APT 3003\nJersey City, NJ 07302-7555\nUnited States",
+    "phone": "+1 201-713-7431",
+    "privacyPolicy": "https://nostrich.org/privacy",
+    "dataSafety": {
+      "source": "https://play.google.com/store/apps/datasafety?id=org.nostrich.app&hl=en&gl=us",
+      "text": [
+        "google_logo Play",
+        "Games",
+        "Apps",
+        "Movies & TV",
+        "Books",
+        "Kids",
+        "Shop devices",
+        "search",
+        "help_outline",
+        "Nostrich: Nostr Client",
+        "RHXO Technology",
+        "privacy_tip",
+        "The developer has provided this information about how this app collects, shares, and handles your data",
+        "Data safety",
+        "The developer says that this app doesn't collect or share any user data. Learn more about data safety",
+        "No data shared with third parties",
+        "The developer says this app doesn't share user data with other companies or organizations. Learn more about how developers declare sharing.",
+        "No data collected",
+        "The developer says this app doesn’t collect user data",
+        "Google Play",
+        "Play Pass",
+        "Play Points",
+        "Gift cards",
+        "Shop devices",
+        "Redeem",
+        "Refund policy",
+        "Kids & family",
+        "Parent Guide",
+        "Family sharing",
+        "Terms of Service",
+        "Privacy",
+        "About Google Play",
+        "Developers",
+        "Google Store",
+        "United States (English (United States))"
+      ]
+    }
+  },
+  "web": {
+    "source": "https://nostrich.org",
+    "status": 200,
+    "finalUrl": "https://nostrich.org/",
+    "title": "Nostrich | Nostr Client",
+    "thirdParty": [
+      {
+        "host": "blossom.ditto.pub",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "blossom.dreamith.to",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "blossom.einundzwanzig.space",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "blossom.nostr.build",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "blossom.oslim.dev",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "blossom.primal.net",
+        "requests": 13,
+        "thirdParty": true
+      },
+      {
+        "host": "cdn.hzrd149.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "cdn.nostr.build",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "cdn.nostrcheck.me",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "cordn.net",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "cornychat.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "cosanostr.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "derekross.me",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "dergigi.com",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "file.nostrmedia.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "files.catbox.moe",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "getalby.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "glub.chat",
+        "requests": 4,
+        "thirdParty": true
+      },
+      {
+        "host": "greensoul.space",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "grunq.com",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "haven.dergigi.com",
+        "requests": 3,
+        "thirdParty": true
+      },
+      {
+        "host": "i.nostr.build",
+        "requests": 3,
+        "thirdParty": true
+      },
+      {
+        "host": "i.ytimg.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "image.nostr.build",
+        "requests": 8,
+        "thirdParty": true
+      },
+      {
+        "host": "inpc.cat",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "live.smittystream.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "m.primal.net",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "media.divine.video",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "noderunnersradio.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.build",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.download",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.mirabusiness.fm",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "nostrplebs.com",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "npub15604np6ccsk7ugph4nrg7kyq7kpme9lmcn4l0q2xk4yd5d6puu2s00dr0u.blossom.band",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "npub1drcccmkncazahf4ujy4tx200y5q6cmcm8kpsu5rmykggyvzw927s8d4wql.blossom.band",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "npub1fhpw2ux9flhcxyl6xp84996qgnkkcy59zqzjvq9fhpxcx7upymus69ds8n.blossom.band",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "opengraph.githubassets.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "pbs.twimg.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "primal.b-cdn.net",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "primal.net",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "r2a.primal.net",
+        "requests": 12,
+        "thirdParty": true
+      },
+      {
+        "host": "relay.hivetalk.org",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "relay.towardsliberty.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "relay.utxo.one",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "roguehashrate.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "routstr.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "sgn.space",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "snort.social",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "spatia-arcana.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "stream.ijmond360.it",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "towardsliberty.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "utxo.one",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "video.nostr.build",
+        "requests": 3,
+        "thirdParty": true
+      },
+      {
+        "host": "zamrock.net",
+        "requests": 1,
+        "thirdParty": true
+      }
+    ],
+    "websockets": [
+      {
+        "host": "directory.yabu.me",
+        "thirdParty": true
+      },
+      {
+        "host": "nos.lol",
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.bitcoiner.social",
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.mom",
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.oxtr.dev",
+        "thirdParty": true
+      },
+      {
+        "host": "profiles.nostr1.com",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.damus.io",
+        "thirdParty": true
+      },
+      {
+        "host": "relay.primal.net",
+        "thirdParty": true
+      }
+    ],
+    "firstPartyHosts": [
+      "nostrich.org"
+    ],
+    "cookies": [
+      {
+        "name": "nostrich_lang",
+        "domain": "nostrich.org",
+        "thirdParty": false
+      }
+    ],
+    "localStorageKeys": [
+      "nostrich:feed:v2",
+      "nostrich:feed:v2:0",
+      "nostrich:hard-blocks:v1",
+      "nostrich:host-health:v1",
+      "nostrich:nip05:v1",
+      "nostrich:outbox:v2",
+      "nostrich:panel:curated-topics:v2:24",
+      "nostrich:panel:spaces",
+      "nostrich:panel:trending-farmed:12",
+      "nostrich:panel:trending-farmed:24",
+      "nostrich:panel:trending-farmed:4",
+      "nostrich:panel:trending-rows:24",
+      "nostrich:panel:trending:12",
+      "nostrich:panel:trending:24",
+      "nostrich:panel:trending:4",
+      "nostrich:panel:zaps:v2",
+      "nostrich:profiles:v1",
+      "nostrich:topics:v6"
+    ],
+    "headers": {
+      "content-security-policy": "upgrade-insecure-requests",
+      "strict-transport-security": null,
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "permissions-policy": "camera=(self \"https://cornychat.com\"), microphone=(self \"https://cornychat.com\"), geolocation=()",
+      "x-frame-options": "SAMEORIGIN"
+    }
+  },
+  "policy": {
+    "source": "https://nostrich.org/privacy",
+    "status": 200,
+    "stated": "October 23, 2026",
+    "chars": 28167,
+    "text": "(see 2026-12-22-privacy.txt)"
+  }
+}

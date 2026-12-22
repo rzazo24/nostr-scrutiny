@@ -1,6 +1,6 @@
 # Jumble — Nostr Scrutiny fact sheet
 
-*Checked on 2026-12-06. Facts and sources only: no score, no verdict.*
+*Checked on 2026-12-06 (updated 2026-12-22). Facts and sources only: no score, no verdict.*
 
 **What it is:** a Nostr client "focused on browsing relays": a web app (jumble.social), also packaged for Android, the desktop (Electron) and Flatpak. Its links appear widely across Nostr, and several forks run their own copies. It runs a few services of its own: a paid translation API, a link-preview server, a Blossom media server and a server for "Login with Google". [jumble.social](https://jumble.social), [Repository](https://github.com/CodyTseng/jumble)
 
@@ -33,13 +33,13 @@
 
 Opened as a first-time visitor (jumble.social, the web app), with nothing clicked, for 8 seconds:
 
-- **Cloudflare Web Analytics:** the page loads Cloudflare's analytics script (static.cloudflareinsights.com). It is **not in the repository's code**; it is added by the hosting (the site is served through Cloudflare).
+- **Cloudflare Web Analytics (gone by 2026-12-22):** on 2026-12-06 the page loaded Cloudflare's analytics script (static.cloudflareinsights.com), which was not in the repository's code but added by the hosting. On 2026-12-22 it was no longer loaded, and the page contacted no other site.
 - **No WebSocket connections** before choosing a feed, **no cookies**; browser storage holds language and feed settings only.
 - **Security headers:** a referrer policy; no HSTS, Content-Security-Policy or framing protection.
 
 ## Where the sources differ
 
-- **No policy to compare.** The website runs Cloudflare's analytics, and the app sends link addresses to Jumble's preview server by default, with no privacy policy describing either.
+- **No policy to compare.** The app sends link addresses to Jumble's preview server by default, with no privacy policy describing it.
 
 ## What could not be checked
 
@@ -49,7 +49,7 @@ Opened as a first-time visitor (jumble.social, the web app), with nothing clicke
 
 ## Sources
 
-- Website: https://jumble.social (visited 2026-12-06)
+- Website: https://jumble.social (visited 2026-12-06 and 2026-12-22)
 - Repository: https://github.com/CodyTseng/jumble (commit `c01a91a`: `README.md`, `LICENSE`, `package.json`, `zapstore.yaml`, `src/constants.ts`, `src/services/local-storage.service.ts`, `src/services/web.service.ts`, `src/services/translation.service.ts`)
 - Release v26.11.2: https://github.com/CodyTseng/jumble/releases/tag/v26.11.2
-- Collected data: `data/jumble/2026-12-06.json` in the Nostr Scrutiny repository
+- Collected data: `data/jumble/2026-12-06.json` and `data/jumble/2026-12-22.json` in the Nostr Scrutiny repository

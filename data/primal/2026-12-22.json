@@ -1,0 +1,350 @@
+{
+  "client": "Primal",
+  "collected": "2026-12-22T01:45:31.365Z",
+  "config": {
+    "name": "Primal",
+    "website": "https://primal.net/home",
+    "appStore": "1673134518",
+    "play": "net.primal.android",
+    "repo": "PrimalHQ/primal-web-app",
+    "privacyPolicy": "https://primal.net/privacy"
+  },
+  "errors": {},
+  "appStore": {
+    "found": true,
+    "source": "https://apps.apple.com/us/app/primal/id1673134518?uo=4",
+    "name": "Primal",
+    "seller": "Primal Systems Incorporated.",
+    "developer": "Primal Systems Incorporated.",
+    "sellerUrl": "https://primal.net",
+    "version": "3.5.65",
+    "versionDate": "2026-10-20T15:51:40Z",
+    "firstRelease": "2023-12-01T08:00:00Z",
+    "rating": 4.88771,
+    "ratings": 944
+  },
+  "github": {
+    "found": true,
+    "source": "https://github.com/PrimalHQ/primal-web-app",
+    "license": "MIT",
+    "archived": false,
+    "created": "2023-01-27T17:39:25Z",
+    "lastPush": "2026-12-17T13:43:54Z",
+    "lastCommit": "2026-12-10T17:11:01Z",
+    "latestRelease": null,
+    "stars": 281
+  },
+  "nip89": [],
+  "play": {
+    "found": true,
+    "source": "https://play.google.com/store/apps/details?id=net.primal.android&hl=en&gl=us",
+    "name": "google_logo Play",
+    "developer": "PRIMAL SYSTEMS INC.",
+    "updated": "Nov 23, 2026",
+    "legalName": "Primal Systems Inc",
+    "email": "support@primal.net",
+    "address": "60 Vernon St\nToronto, ON M6P 1T1\nCanada",
+    "phone": "+1 437-562-7629",
+    "privacyPolicy": null,
+    "dataSafety": {
+      "source": "https://play.google.com/store/apps/datasafety?id=net.primal.android&hl=en&gl=us",
+      "text": [
+        "google_logo Play",
+        "Games",
+        "Apps",
+        "Movies & TV",
+        "Books",
+        "Kids",
+        "Shop devices",
+        "search",
+        "help_outline",
+        "Primal",
+        "PRIMAL SYSTEMS INC.",
+        "privacy_tip",
+        "The developer has provided this information about how this app collects, shares, and handles your data",
+        "Data safety",
+        "Here's more information the developer has provided about the kinds of data this app may collect and share, and security practices the app may follow. Data practices may vary based on your app version, use, region, and age. Learn more",
+        "No data shared with third parties",
+        "The developer says this app doesn't share user data with other companies or organizations. Learn more about how developers declare sharing.",
+        "Data collected",
+        "Data this app may collect",
+        "Photos and videos",
+        "Photos and Videos",
+        "expand_more",
+        "Personal info",
+        "Name, Email address, and User IDs",
+        "expand_more",
+        "Security practices",
+        "Data is encrypted in transit",
+        "Your data is transferred over a secure connection",
+        "You can request that data be deleted",
+        "The developer provides a way for you to request that your data be deleted",
+        "info",
+        "For more information about collected and shared data, see the developer's privacy policy",
+        "Google Play"
+      ]
+    }
+  },
+  "web": {
+    "source": "https://primal.net/home",
+    "status": 200,
+    "finalUrl": "https://primal.net/home",
+    "title": "Primal",
+    "thirdParty": [
+      {
+        "host": "birobela.blossom.band",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "blossom.ditto.pub",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "blossom.dreamith.to",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "blossom.jumble.social",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "blossom.mypathtofire.de",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "canoe.coracle.social",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "cdn.nostr.build",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "cdn.nostrcheck.me",
+        "requests": 3,
+        "thirdParty": true
+      },
+      {
+        "host": "circle-ay.info",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "coracle.social",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "dergigi.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "fonts.gstatic.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "googleads.g.doubleclick.net",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "i.nostr.build",
+        "requests": 3,
+        "thirdParty": true
+      },
+      {
+        "host": "i.ytimg.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "image.nostr.build",
+        "requests": 19,
+        "thirdParty": true
+      },
+      {
+        "host": "jnn-pa.googleapis.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "media.21media.to",
+        "requests": 3,
+        "thirdParty": true
+      },
+      {
+        "host": "media.poster.place",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "melvincarvalho.com",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "npub10vsdn82fps4vwjaqxcpwj0nyync0cfrp2f5qlayrljh6d549gx5s0y9eap.blossom.band",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "npub15604np6ccsk7ugph4nrg7kyq7kpme9lmcn4l0q2xk4yd5d6puu2s00dr0u.blossom.band",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "npub18dy8sffsw527dkgrwy90yw84y4nd7yq9cllmn6trje0kenp0lw9qpundjr.blossom.band",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "npub1duxvwut8fsjfgcnujvg80h8z9tzwufz302l97u3n4lq92rrsm60qcydp0h.blossom.band",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "npub1gpqqfhw2hnewvp5qg9alfdntkh0h0p8ceklgljcqrjc32maw8ewsgrucd3.blossom.band",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "npub1uwjejfyn8j0e7t0cx3ys2h4nsk83fq8a6rz7mw2a7z97mnfwvcjqcvaxfl.blossom.band",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "npub1whgjzsdrjxv5csrz2q032hpwxnjp4rpulxl0nexh62vz2dzc683qh8wqu9.blossom.band",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "nstr.utn.lol",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "opensats.org",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "primaldata.s3.us-east-005.backblazeb2.com",
+        "requests": 3,
+        "thirdParty": true
+      },
+      {
+        "host": "profilepics.nostur.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "relay.utxo.one",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "rogue.earth",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "static.doubleclick.net",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "vitorpamplona.com",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "www.google.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "www.youtube.com",
+        "requests": 8,
+        "thirdParty": true
+      },
+      {
+        "host": "x21.social",
+        "requests": 6,
+        "thirdParty": true
+      }
+    ],
+    "websockets": [
+      {
+        "host": "cache2.primal.net",
+        "thirdParty": false
+      },
+      {
+        "host": "relay.primal.net",
+        "thirdParty": false
+      }
+    ],
+    "firstPartyHosts": [
+      "blossom.primal.net",
+      "m.primal.net",
+      "media.primal.net",
+      "primal.net",
+      "r2.primal.net",
+      "r2a.primal.net"
+    ],
+    "cookies": [
+      {
+        "name": "__Secure-YNID",
+        "domain": ".youtube.com",
+        "thirdParty": true
+      },
+      {
+        "name": "YSC",
+        "domain": ".youtube.com",
+        "thirdParty": true
+      },
+      {
+        "name": "VISITOR_INFO1_LIVE",
+        "domain": ".youtube.com",
+        "thirdParty": true
+      },
+      {
+        "name": "VISITOR_PRIVACY_METADATA",
+        "domain": ".youtube.com",
+        "thirdParty": true
+      },
+      {
+        "name": "__Secure-ROLLOUT_TOKEN",
+        "domain": ".youtube.com",
+        "thirdParty": true
+      }
+    ],
+    "localStorageKeys": [
+      "animated",
+      "loginType",
+      "theme"
+    ],
+    "headers": {
+      "content-security-policy": "script-src 'self' 'sha256-bvbPm24GZspH9fFuucaWM0ptezo1mWBja7W5i+EHcUA=' https://js.stripe.com https://*.js.stripe.com https://accounts.google.com/gsi/client https://appleid.cdn-apple.com/appleauth/ https://cdn.jsdelivr.net/npm/video.js@8/dist/video.min.js; worker-src 'self' blob:; object-src 'none'; base-uri 'self'",
+      "strict-transport-security": null,
+      "referrer-policy": null,
+      "permissions-policy": null,
+      "x-frame-options": null
+    }
+  },
+  "policy": {
+    "source": "https://primal.net/privacy",
+    "status": 200,
+    "stated": "FEBRUARY 21, 2024",
+    "chars": 5857,
+    "text": "(see 2026-12-22-privacy.txt)"
+  }
+}

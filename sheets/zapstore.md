@@ -1,13 +1,13 @@
 # Zapstore — Nostr Scrutiny fact sheet
 
-*Checked on 2026-12-05. Facts and sources only: no score, no verdict.*
+*Checked on 2026-12-05 (updated 2026-12-22). Facts and sources only: no score, no verdict.*
 
 **What it is:** an **app store** for Android, aimed at phones without Google services (GrapheneOS, LineageOS and similar). The catalog is a set of Nostr events kept on the phone; the app files are served over Blossom; apps are signed by developers' Nostr keys, and many listings are indexed by the catalog itself from public forges such as GitHub. Several apps reviewed here are distributed only or mainly through it (Coracle, T-Bone, Amber's offline build). [zapstore.dev](https://zapstore.dev), [Repository](https://github.com/zapstore/zapstore)
 
 ## Who is behind it
 
 - **"The Zapstore team"**, per the terms; the About page names a founder and a backend developer by their handles, says it is "incubated by And Other Stuff" and lists **OpenSats**, **HRF** and **Freedom Tech Co.** as donors. No company is named as the operator.
-- **Distribution:** GitHub releases and zapstore.dev (version **2.0.5**, 2026-11-17). **Not on Google Play** or F-Droid.
+- **Distribution:** GitHub releases and zapstore.dev (version **2.0.6**, 2026-12-09). **Not on Google Play** or F-Droid.
 - No NIP-89 app announcement (kind 31990) was found on four large relays.
 
 ## Your keys
@@ -16,7 +16,7 @@
 
 ## Code
 
-- Open source, Kotlin / Jetpack Compose. The README and `zapstore.yaml` say **MIT**, but the repository has **no LICENSE file**, so GitHub shows no licence. Last commit 2026-11-18. The README says pull requests are not accepted.
+- Open source, **MIT**, Kotlin / Jetpack Compose. The repository has had a LICENSE file since 2026-12-09; before, only the README and `zapstore.yaml` said MIT. [Commit](https://github.com/zapstore/zapstore/commit/1066269) Last commit 2026-12-09. The README says pull requests are not accepted.
 - **Reproducible builds documented:** each release APK "rebuilds byte for byte from its tag", with a script to check it (`tools/release/verify.sh`). [README](https://github.com/zapstore/zapstore/blob/421c98d/README.md)
 - **No analytics, crash-reporting or Google library** among the dependencies. [build.gradle.kts](https://github.com/zapstore/zapstore/blob/421c98d/build.gradle.kts)
 - **No security audit was found.**
@@ -50,8 +50,8 @@ Opened as a first-time visitor (zapstore.dev), with nothing clicked, for 8 secon
 
 ## Where the sources differ
 
-- **Daily usage count:** the policy describes a first-of-the-day/week/month flag on catalog updates and a setting to turn it off; neither was found in the published code (latest commit 2026-11-18, release 2.0.5). It may come in a later version.
-- **Licence:** MIT is claimed in the README and `zapstore.yaml`, but the repository has no LICENSE file.
+- **Daily usage count:** the policy describes a first-of-the-day/week/month flag on catalog updates and a setting to turn it off; neither was found in the published code (looked for again on 2026-12-22: latest commit 2026-12-09, release 2.0.6). It may come in a later version.
+- **Licence (fixed 2026-12-09):** MIT was claimed in the README and `zapstore.yaml` while the repository had no LICENSE file. It has one now.
 
 ## What could not be checked
 
@@ -63,5 +63,5 @@ Opened as a first-time visitor (zapstore.dev), with nothing clicked, for 8 secon
 
 - Website and policy: https://zapstore.dev, https://zapstore.dev/help/privacy (copy of 2026-12-05 in `data/zapstore/`), https://zapstore.dev/terms, https://zapstore.dev/about
 - Repository: https://github.com/zapstore/zapstore (commit `421c98d`: `README.md`, `zapstore.yaml`, `build.gradle.kts`, `src/main/AndroidManifest.xml`, `src/main/kotlin/dev/zapstore/app/` — `AppConfig.kt`, `DeviceSettings.kt`, `catalog/CatalogSync.kt`; `iolite/src/main/kotlin/dev/zapstore/iolite/Iolite.kt`)
-- Release 2.0.5: https://github.com/zapstore/zapstore/releases/tag/2.0.5
-- Collected data: `data/zapstore/2026-12-05.json` in the Nostr Scrutiny repository
+- Releases: https://github.com/zapstore/zapstore/releases/tag/2.0.5, https://github.com/zapstore/zapstore/releases/tag/2.0.6
+- Collected data: `data/zapstore/2026-12-05.json` and `data/zapstore/2026-12-22.json` in the Nostr Scrutiny repository

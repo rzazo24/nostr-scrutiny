@@ -1,13 +1,13 @@
 # Primal — Nostr Scrutiny fact sheet
 
-*Checked on 2026-10-24 (updated 2026-12-12: the December web worm). Facts and sources only: no score, no verdict.*
+*Checked on 2026-10-24 (updated 2026-12-12: the December web worm; and 2026-12-22). Facts and sources only: no score, no verdict.*
 
 **What it is:** a Nostr client for the web, iPhone and Android, with a hosted wallet and a paid "Premium" tier. [primal.net](https://primal.net)
 
 ## Who is behind it
 
-- **App Store:** sold by **Primal Systems Incorporated.**, version 3.5.65 of 2026-10-20. [App Store](https://apps.apple.com/us/app/primal/id1673134518)
-- **Google Play:** developer **Primal Systems Inc**, contact support@primal.net, updated 2026-10-19. [Google Play](https://play.google.com/store/apps/details?id=net.primal.android)
+- **App Store:** sold by **Primal Systems Incorporated.**, version 3.5.65 of 2026-10-20, still the current one on 2026-12-22. [App Store](https://apps.apple.com/us/app/primal/id1673134518)
+- **Google Play:** developer **Primal Systems Inc**, contact support@primal.net, updated 2026-11-23. [Google Play](https://play.google.com/store/apps/details?id=net.primal.android)
 - **Privacy policy:** Primal Systems Inc. and its affiliates; the website gives Doral, Florida (US). The hosted wallet is offered "in partnership with our affiliate Zap Solutions, Inc. ("Strike")". [Privacy policy](https://primal.net/privacy)
 - **People:** Primal's website names no one. On Nostr, the account **miljan**, whose address `miljan@primal.net` is verified by primal.net itself (NIP-05), describes itself as "Building Primal". Added after a reader pointed it out. [Verification](https://primal.net/.well-known/nostr.json?name=miljan)
 - No NIP-89 app announcement (kind 31990) was found for Primal on four large relays.
@@ -51,6 +51,7 @@ Opened as a first-time visitor, with nothing clicked, for 8 seconds:
 - **One WebSocket connection, to `cache2.primal.net`:** the web app reads Nostr through Primal's own caching service, not directly from relays. That service sees what is asked for and the visitor's IP address.
 - **The browser contacted 35 other sites**, nearly all of them hosting the pictures and videos in the feed (for example `pbs.twimg.com`, `i.nostr.build`, `primaldata.s3.us-east-005.backblazeb2.com`). Each of these sites receives the visitor's IP address.
 - No cookies, 3 entries in the browser's storage, and no security headers such as a Content-Security-Policy (as of 2026-10-24). **As of 2026-12-12 the web app sends a Content-Security-Policy** that only allows scripts from primal.net itself and a short list of named services (Stripe, Google and Apple sign-in, a video player).
+- **YouTube videos in the feed** load YouTube's own player without a click: on 2026-12-22, with one in view, the browser also contacted youtube.com, google.com and Google's advertising hosts (doubleclick.net), and YouTube set five cookies. All of it came from inside YouTube's player; Primal set no cookies.
 - **Android app:** uses Firebase Cloud Messaging (Google) for push notifications, according to its code.
 
 ## Moderation: what the terms say
@@ -82,4 +83,4 @@ The terms of service (dated **February 19, 2024**) say, among other things: [Ter
 - Privacy policy: https://primal.net/privacy (copy of 2026-10-24 in `data/primal/`)
 - Terms of service: https://primal.net/terms (copy of 2026-11-08 in `data/primal/`)
 - Issue #253 and the fix: https://github.com/PrimalHQ/primal-web-app/issues/253, https://github.com/PrimalHQ/primal-web-app/commit/2a5d8935abf34e8c6a8d967b1c9705288ca857c1 (copy of the issue, the fix and the web app's headers as of 2026-12-12 in `data/primal/2026-12-12-incident.json`)
-- Collected data: `data/primal/2026-10-24.json` in the Nostr Scrutiny repository
+- Collected data: `data/primal/2026-10-24.json` and `data/primal/2026-12-22.json` in the Nostr Scrutiny repository

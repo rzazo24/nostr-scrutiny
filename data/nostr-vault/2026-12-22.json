@@ -1,0 +1,54 @@
+{
+  "client": "Nostr Vault",
+  "collected": "2026-12-22T01:44:27.269Z",
+  "config": {
+    "name": "Nostr Vault",
+    "website": "https://nostrvault.app/vault/",
+    "repo": "btcforplebs/nostr-vault",
+    "privacyPolicy": "https://nostrvault.app/privacy.html"
+  },
+  "errors": {},
+  "github": {
+    "found": true,
+    "source": "https://github.com/btcforplebs/nostr-vault",
+    "license": "MIT",
+    "archived": false,
+    "created": "2025-09-05T13:08:36Z",
+    "lastPush": "2026-12-21T10:56:03Z",
+    "lastCommit": "2026-12-21T09:01:50Z",
+    "latestRelease": {
+      "tag": "v3.5.0-b165",
+      "date": "2026-12-17T16:19:04Z",
+      "url": "https://github.com/btcforplebs/nostr-vault/releases/tag/v3.5.0-b165"
+    },
+    "stars": 21
+  },
+  "nip89": [],
+  "web": {
+    "source": "https://nostrvault.app/vault/",
+    "status": 200,
+    "finalUrl": "https://nostrvault.app/vault/",
+    "title": "Nostr Vault",
+    "thirdParty": [],
+    "websockets": [],
+    "firstPartyHosts": [
+      "nostrvault.app"
+    ],
+    "cookies": [],
+    "localStorageKeys": [],
+    "headers": {
+      "content-security-policy": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; media-src 'self' https: blob:; connect-src 'self' https: wss: http://*.onion; frame-src 'self' http://*.localhost:*; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'self'; require-trusted-types-for 'script'; trusted-types nv-napplet nv-sw",
+      "strict-transport-security": null,
+      "referrer-policy": "no-referrer",
+      "permissions-policy": null,
+      "x-frame-options": "SAMEORIGIN"
+    }
+  },
+  "policy": {
+    "source": "https://nostrvault.app/privacy.html",
+    "status": 200,
+    "stated": "December 21, 2026",
+    "chars": 8572,
+    "text": "(see 2026-12-22-privacy.txt)"
+  }
+}

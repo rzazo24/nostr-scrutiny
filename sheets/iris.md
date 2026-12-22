@@ -1,6 +1,6 @@
 # Iris — Nostr Scrutiny fact sheet
 
-*Checked on 2026-12-12. Facts and sources only: no score, no verdict.*
+*Checked on 2026-12-12 (updated 2026-12-22). Facts and sources only: no score, no verdict.*
 
 **What it is:** a Nostr web client, "Iris social" at [social.iris.to](https://social.iris.to), part of a set of apps under [iris.to](https://iris.to) ("Iris: The Freedom Toolkit": social, chat, market, meet). Its author describes a home feed ranked in the browser: it "starts with recent posts from people you follow and posts they like or repost, then uses an on-device linear model to rank posts based on your reading and interactions". [Repository](https://github.com/irislib/iris-client)
 
@@ -35,7 +35,7 @@ Opened as a first-time visitor (social.iris.to), with nothing clicked, for 8 sec
 - **Relays:** relay.primal.net, nos.lol, relay.ditto.pub, relay.snort.social and Iris's own `temp.iris.to`. Default relays in the GitHub code also include relay.damus.io. [relays.ts](https://github.com/irislib/iris-client/blob/c18b0fa/src/shared/constants/relays.ts)
 - **Pictures through Iris's proxy:** images and videos are loaded through `imgproxy.iris.to` and `vidproxy.iris.to` by default, so the hosts of the pictures do not see the visitor, and Iris's proxy does. [imgproxy.ts](https://github.com/irislib/iris-client/blob/c18b0fa/src/shared/utils/imgproxy.ts)
 - **No cookies.** The site is served through Cloudflare.
-- **Security headers:** a strict Content-Security-Policy (scripts only from the site itself, plus Cloudflare's challenge page; no framing), HSTS, a referrer policy and a permissions policy.
+- **Security headers:** a strict Content-Security-Policy (scripts only from the site itself, plus Cloudflare's challenge page; no framing), HSTS, a referrer policy and a permissions policy. By 2026-12-22 it also allows the page to embed `wallet.iris.to`; nothing was loaded from there on a first visit.
 
 ## Where the sources differ
 
@@ -54,4 +54,4 @@ Opened as a first-time visitor (social.iris.to), with nothing clicked, for 8 sec
 - Repository: https://github.com/irislib/iris-client (commit `c18b0fa`: `README.md`, `LICENSE`, `package.json`, `src/stores/user.ts`, `src/pages/settings/Keys.tsx`, `src/shared/constants/relays.ts`, `src/shared/utils/imgproxy.ts`, `src/lib/peerRuntime.ts`)
 - Releases: https://github.com/irislib/iris-client/releases
 - The author's note on the ranked feed (Nostr, 2026-12-10)
-- Collected data: `data/iris/2026-12-12.json` in the Nostr Scrutiny repository
+- Collected data: `data/iris/2026-12-12.json` and `data/iris/2026-12-22.json` in the Nostr Scrutiny repository

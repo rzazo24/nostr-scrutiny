@@ -1,6 +1,6 @@
 # Ditto — Nostr Scrutiny fact sheet
 
-*Checked on 2026-11-22 (updated 2026-11-23). Facts and sources only: no score, no verdict.*
+*Checked on 2026-11-22 (updated 2026-11-23 and 2026-12-22). Facts and sources only: no score, no verdict.*
 
 > **Update 2026-11-23:** after this sheet was published, Ditto's developer answered on Nostr and changed three things the same day, all in **version 2.46.7** (released 2026-11-23) and a new privacy policy: Sentry crash reporting was removed from the code; the policy now names the relays Ditto runs; and a pasted key can be locked behind a password (NIP-49) on the web, with more prompts to use a signer. The store apps may take a few days to reach 2.46.7. The findings below are kept with what was true on 2026-11-22 and what changed.
 
@@ -9,7 +9,7 @@
 ## Who is behind it
 
 - **Soapbox Technology LLC**, the seller on the App Store and the developer and legal name on Google Play. The privacy policy names no company and points to soapbox.pub for contact. [Privacy policy](https://ditto.pub/privacy)
-- **Distribution:** App Store (version 2.46.5 of 2026-11-20, first released 2026-04-15, 4.8 stars from 26 ratings), Google Play (updated 2026-11-20) and the web app.
+- **Distribution:** App Store (version 2.46.14 as of 2026-12-22, first released 2026-04-15), Google Play (updated 2026-12-21) and the web app.
 - No NIP-89 app announcement (kind 31990) was found on four large relays.
 
 ## Your keys
@@ -20,7 +20,7 @@
 
 ## Code
 
-- Open source, **AGPL-3.0**, on **GitLab** (not GitHub): one repository for the web app and the iPhone and Android apps (built with Capacitor). Last commit and release `v2.46.5` on 2026-11-20. [gitlab.com/soapbox-pub/ditto](https://gitlab.com/soapbox-pub/ditto)
+- Open source, **AGPL-3.0**, on **GitLab** (not GitHub): one repository for the web app and the iPhone and Android apps (built with Capacitor). Last commit and release `v2.46.14` on 2026-12-20. [gitlab.com/soapbox-pub/ditto](https://gitlab.com/soapbox-pub/ditto)
 - **No security audit was found.**
 
 ## Privacy: what the policy says
@@ -30,7 +30,7 @@ The policy (dated **2026-03-18**) is short and written for the web app ("stored 
 
 ## Privacy: what the stores say
 
-- **Google Play, "Data safety":** no data shared; data collected: **crash logs** and **app interactions**; encrypted in transit; deletion can be requested.
+- **Google Play, "Data safety" (changed by 2026-12-22):** "doesn't collect or share any user data". Until then it declared **crash logs** and **app interactions** as collected.
 
 ## Privacy: what the code shows
 
@@ -51,7 +51,7 @@ Opened as a first-time visitor (ditto.pub, the web app), with nothing clicked, f
 ## Where the sources differ
 
 - **Relays (fixed 2026-11-23):** the policy said Ditto did not operate the relays while relay.ditto.pub, its own, was the default and search relay. The new policy names both relays Ditto runs.
-- **Analytics and crashes:** the policy says there are no analytics or tracking scripts; on 2026-11-23 Google Play still declared crash logs and app interactions collected. Sentry was in the code until 2.46.7.
+- **Analytics and crashes (no longer differ):** the policy says there are no analytics or tracking scripts, Sentry has been out of the code since 2.46.7, and Google Play no longer declares crash logs or app interactions, as it still did on 2026-11-23.
 
 ## What could not be checked
 
@@ -62,10 +62,10 @@ Opened as a first-time visitor (ditto.pub, the web app), with nothing clicked, f
 
 ## Sources
 
-- Website and policy: https://ditto.pub, https://ditto.pub/privacy (copies of 2026-11-22 and 2026-11-23 in `data/ditto/`), https://about.ditto.pub
+- Website and policy: https://ditto.pub, https://ditto.pub/privacy (copies of 2026-11-22, 2026-11-23 and 2026-12-22 in `data/ditto/`), https://about.ditto.pub
 - App Store: https://apps.apple.com/app/id6761851821
 - Google Play: https://play.google.com/store/apps/details?id=pub.ditto.app (and its Data safety page)
 - Repository: https://gitlab.com/soapbox-pub/ditto (commits `acc83e25`, `6f4f07ef`, `d71af4a3` of 2026-11-23, release v2.46.7; and commit `a32223eb`: `src/lib/appRelays.ts`, `src/lib/secureStorage.ts`, `src/lib/sentry.ts`, `src/components/SentryProvider.tsx`, `src/App.tsx`, `src/lib/nostrPush.ts`, `package.json`, `LICENSE`)
 - Served web code of ditto.pub on 2026-11-22 (`/assets/index-BnnyM71a.js`: empty Sentry address)
 - Relay-list count of 2026-11-19 (NIP-65 lists on purplepag.es), published on Nostr
-- Collected data: `data/ditto/2026-11-22.json` in the Nostr Scrutiny repository
+- Collected data: `data/ditto/2026-11-22.json` and `data/ditto/2026-12-22.json` in the Nostr Scrutiny repository

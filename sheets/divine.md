@@ -1,13 +1,13 @@
 # Divine — Nostr Scrutiny fact sheet
 
-*Checked on 2026-11-22. Facts and sources only: no score, no verdict.*
+*Checked on 2026-11-22 (updated 2026-12-22). Facts and sources only: no score, no verdict.*
 
 **What it is:** a short-video app on Nostr, a revival of Vine (it also shows the old Vine archive), for iPhone, Android and the web (divine.video). Its relay, relay.divine.video, was in **7.6%** of the relay lists updated between 12 and 19 November 2026 in a count of 15,453 accounts. [divine.video](https://divine.video)
 
 ## Who is behind it
 
 - The privacy policy names **Verse Communications PBC dba Divine**, in the United States (Oregon address). The App Store seller is **Verse Communications, Inc.**; on Google Play the developer is "Verse Communication PBC" and the legal name "Verse Communications, Inc.". [Privacy policy](https://divine.video/privacy)
-- **Distribution:** App Store (version 1.0.31 of 2026-11-19, first released 2026-04-29, 4.2 stars from 179 ratings) and Google Play (updated 2026-11-16); the web app at divine.video.
+- **Distribution:** App Store (version 1.0.38 as of 2026-12-22, first released 2026-04-29, 4.2 stars from 185 ratings) and Google Play (updated 2026-12-20); the web app at divine.video.
 - No NIP-89 app announcement (kind 31990) was found on four large relays.
 
 ## Your keys
@@ -17,19 +17,20 @@
 
 ## Code
 
-- Open source, **MPL-2.0**: [divine-mobile](https://github.com/divinevideo/divine-mobile) (Flutter; last commit 2026-11-22; latest GitHub release 1.0.29 of 2026-11-16, behind the 1.0.31 in the App Store), [divine-web](https://github.com/divinevideo/divine-web), [divine-blossom](https://github.com/divinevideo/divine-blossom) (video hosting) and more; Keycast is MIT. Some services (push, router, upload server, identity verification) have no licence on GitHub.
+- Open source, **MPL-2.0**: [divine-mobile](https://github.com/divinevideo/divine-mobile) (Flutter; last commit 2026-12-21; latest GitHub release 1.0.44 of 2026-12-20, ahead of the 1.0.38 in the App Store), [divine-web](https://github.com/divinevideo/divine-web), [divine-blossom](https://github.com/divinevideo/divine-blossom) (video hosting) and more; Keycast is MIT. Some services (push, router, upload server, identity verification) have no licence on GitHub.
 - The app uses **Shorebird**, which lets Divine push code updates to installed apps without a new store release (the policy says so).
 - **No security audit was found.**
 
 ## Privacy: what the policy says
 
-The policy (dated **2026-11-05**) covers only "Divine-controlled infrastructure". Among other things:
+The policy (dated **2026-12-15**; first read in its 2026-11-05 version) covers only "Divine-controlled infrastructure". Among other things:
 
 - It collects device and browser information, **IP address**, **approximate location** from network signals, and logs.
 - **Shorebird** receives a random per-install identifier, versions, platform and update status.
 - **When you are signed in, the app tells Divine when it opens and closes, and checks in once a minute while it is open**, "only to time notifications"; kept from three minutes to 90 days depending on the item.
 - Moderation records and "identifiers or hashes used to detect abuse".
-- Disclosure to unnamed "service providers". **It does not name Google, Firebase or Zendesk.**
+- Disclosure to unnamed "service providers". **It does not name Google, Firebase, Zendesk or Sentry.**
+- **Under 16 (changed 2026-12-15):** Divine "does not offer accounts to people under 16"; a parent or guardian may hold an account and use it with their family. Accounts approved earlier with parental consent stay open. Before, under-16s could use it with that consent.
 
 ## Privacy: what the stores say
 
@@ -49,15 +50,16 @@ The policy (dated **2026-11-05**) covers only "Divine-controlled infrastructure"
 
 Opened as a first-time visitor (divine.video, the web app), with nothing clicked, for 8 seconds:
 
-- **WebSocket connections to 4 relays:** relay.divine.video, relay.primal.net, relay.damus.io and purplepag.es.
-- **Other sites contacted:** Google Fonts, **storage.googleapis.com**, and for the Vine archive v.cdn.vine.co, vines.s3.amazonaws.com and web.archive.org.
-- **No cookies**; one item in browser storage (`nostr:login`).
+- **WebSocket connections to 4 relays:** relay.divine.video, relay.primal.net, relay.damus.io and purplepag.es. On 2026-12-22, only to relay.divine.video.
+- **Other sites contacted:** Google Fonts, **storage.googleapis.com**, and for the Vine archive v.cdn.vine.co, vines.s3.amazonaws.com and web.archive.org (these three were not contacted on 2026-12-22).
+- **Sentry (seen on 2026-12-22, not on 2026-11-22):** opening the page sends the start of a session to Sentry, an error-monitoring company in the US, with the browser's user agent and the site version. The web code also reports errors, and timings for 30% of page loads; for signed-in users it **sets their Nostr public key as the user ID**. Session recording is switched off in the served code. [sentry.ts](https://github.com/divinevideo/divine-web/blob/7072afa/src/lib/sentry.ts), [SentryUserSync.tsx](https://github.com/divinevideo/divine-web/blob/7072afa/src/components/SentryUserSync.tsx)
+- **No cookies**; one item in browser storage (`nostr:login`); on 2026-12-22 also two lists of the videos watched, kept in the browser.
 - **Security headers:** none of HSTS, Content-Security-Policy, referrer policy or framing protection.
 
 ## Where the sources differ
 
 - **Data collection:** Google Play says the app collects and shares no data. The policy lists IP address, approximate location, device information, logs and per-minute check-ins; the code sends analytics and crash reports to Google with the Nostr public key as the user ID, and publishes view events.
-- **Third parties:** the policy does not name Google/Firebase, Zendesk or the Cloudflare geo-check.
+- **Third parties:** the policy does not name Google/Firebase, Zendesk, Sentry or the Cloudflare geo-check.
 
 ## What could not be checked
 
@@ -69,9 +71,9 @@ Opened as a first-time visitor (divine.video, the web app), with nothing clicked
 
 ## Sources
 
-- Website and policy: https://divine.video, https://divine.video/privacy (copy of 2026-11-22 in `data/divine/`)
+- Website and policy: https://divine.video, https://divine.video/privacy (copies of 2026-11-22 and 2026-12-22 in `data/divine/`)
 - App Store: https://apps.apple.com/app/id6747959501
 - Google Play: https://play.google.com/store/apps/details?id=co.openvine.app (and its Data safety page)
-- Repositories: https://github.com/divinevideo/divine-mobile (commit `a463fc7`: `mobile/pubspec.yaml`, `mobile/lib/providers/analytics_providers.dart`, `mobile/lib/services/analytics_service.dart`, `mobile/lib/services/crash_reporting_service.dart`, `mobile/lib/services/view_event_publisher.dart`, `mobile/lib/services/geo_blocking_service.dart`, `mobile/lib/screens/settings/privacy_settings_screen.dart`, `mobile/lib/providers/auth_providers.dart`), https://github.com/divinevideo/keycast
+- Repositories: https://github.com/divinevideo/divine-mobile (commit `a463fc7`: `mobile/pubspec.yaml`, `mobile/lib/providers/analytics_providers.dart`, `mobile/lib/services/analytics_service.dart`, `mobile/lib/services/crash_reporting_service.dart`, `mobile/lib/services/view_event_publisher.dart`, `mobile/lib/services/geo_blocking_service.dart`, `mobile/lib/screens/settings/privacy_settings_screen.dart`, `mobile/lib/providers/auth_providers.dart`), https://github.com/divinevideo/keycast, https://github.com/divinevideo/divine-web (commit `7072afa`: `src/lib/sentry.ts`, `src/components/SentryUserSync.tsx`)
 - Relay-list count of 2026-11-19 (NIP-65 lists on purplepag.es), published on Nostr
-- Collected data: `data/divine/2026-11-22.json` in the Nostr Scrutiny repository
+- Collected data: `data/divine/2026-11-22.json` and `data/divine/2026-12-22.json` in the Nostr Scrutiny repository
