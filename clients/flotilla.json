@@ -1,0 +1,9 @@
+{
+  "name": "Flotilla",
+  "website": "https://app.flotilla.social",
+  "appStore": "6741344107",
+  "play": "social.flotilla",
+  "repo": "coracle-social/flotilla",
+  "privacyPolicy": "https://flotilla.social/privacy",
+  "note": "Relay-based communities (NIP-29 groups) with voice and video calls, by Coracle Social (hodlbod): web, Android, iPhone and desktop."
+}

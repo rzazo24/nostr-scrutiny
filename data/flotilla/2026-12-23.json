@@ -1,0 +1,159 @@
+{
+  "client": "Flotilla",
+  "collected": "2026-12-23T20:13:45.061Z",
+  "config": {
+    "name": "Flotilla",
+    "website": "https://app.flotilla.social",
+    "appStore": "6741344107",
+    "play": "social.flotilla",
+    "repo": "coracle-social/flotilla",
+    "privacyPolicy": "https://flotilla.social/privacy",
+    "note": "Relay-based communities (NIP-29 groups) with voice and video calls, by Coracle Social (hodlbod): web, Android, iPhone and desktop."
+  },
+  "errors": {},
+  "appStore": {
+    "found": true,
+    "source": "https://apps.apple.com/us/app/flotilla-chat/id6741344107?uo=4",
+    "name": "Flotilla Chat",
+    "seller": "Coracle Social LLC",
+    "developer": "Coracle Social LLC",
+    "sellerUrl": "https://flotilla.social/",
+    "version": "1.17.0",
+    "versionDate": "2026-12-23T06:55:36Z",
+    "firstRelease": "2025-02-22T08:00:00Z",
+    "rating": 0,
+    "ratings": 0
+  },
+  "github": {
+    "found": true,
+    "source": "https://github.com/coracle-social/flotilla",
+    "license": "MIT",
+    "archived": false,
+    "created": "2024-08-05T21:46:59Z",
+    "lastPush": "2026-12-22T20:36:59Z",
+    "lastCommit": "2026-11-03T21:08:22Z",
+    "latestRelease": {
+      "tag": "1.17.0",
+      "date": "2026-12-22T20:55:51Z",
+      "url": "https://github.com/coracle-social/flotilla/releases/tag/1.17.0"
+    },
+    "stars": 84
+  },
+  "nip89": [],
+  "play": {
+    "found": true,
+    "source": "https://play.google.com/store/apps/details?id=social.flotilla&hl=en&gl=us",
+    "name": "google_logo Play",
+    "developer": "Coracle Social LLC",
+    "updated": "Dec 22, 2026",
+    "legalName": "CORACLE SOCIAL LLC",
+    "email": "hodlbod@coracle.social",
+    "privacyPolicy": "https://flotilla.social/privacy",
+    "dataSafety": {
+      "source": "https://play.google.com/store/apps/datasafety?id=social.flotilla&hl=en&gl=us",
+      "text": [
+        "Data shared",
+        "Data that may be shared with other companies or organizations",
+        "App activity",
+        "Other user-generated content",
+        "expand_more",
+        "Calendar",
+        "Calendar events",
+        "expand_more",
+        "Photos and videos",
+        "Photos and Videos",
+        "expand_more",
+        "Contacts",
+        "Contacts",
+        "expand_more",
+        "Messages",
+        "Other in-app messages",
+        "expand_more",
+        "Location",
+        "Approximate location",
+        "expand_more",
+        "Data collected",
+        "Data this app may collect",
+        "App activity",
+        "Other user-generated content",
+        "expand_more",
+        "Calendar",
+        "Calendar events",
+        "expand_more",
+        "Photos and videos",
+        "Photos and Videos",
+        "expand_more",
+        "App info and performance",
+        "Crash logs",
+        "expand_more",
+        "Contacts",
+        "Contacts",
+        "expand_more",
+        "Messages",
+        "Other in-app messages",
+        "expand_more",
+        "Location",
+        "Approximate location",
+        "expand_more",
+        "Security practices",
+        "Data is encrypted in transit",
+        "Your data is transferred over a secure connection",
+        "You can request that data be deleted",
+        "The developer provides a way for you to request that your data be deleted",
+        "info",
+        "For more information about collected and shared data, see the developer's privacy policy",
+        "Google Play"
+      ]
+    }
+  },
+  "web": {
+    "source": "https://app.flotilla.social",
+    "status": 200,
+    "finalUrl": "https://app.flotilla.social/",
+    "title": "Flotilla",
+    "thirdParty": [
+      {
+        "host": "plausible.coracle.social",
+        "requests": 1,
+        "thirdParty": true
+      }
+    ],
+    "websockets": [],
+    "firstPartyHosts": [
+      "app.flotilla.social"
+    ],
+    "cookies": [],
+    "localStorageKeys": [
+      "CapacitorStorage.calendarView",
+      "CapacitorStorage.checked",
+      "CapacitorStorage.device",
+      "CapacitorStorage.dismissedRelayNotifications",
+      "CapacitorStorage.flTheme",
+      "CapacitorStorage.forceHealthChecks",
+      "CapacitorStorage.includedHomeActivityTypes",
+      "CapacitorStorage.notificationSettings",
+      "CapacitorStorage.pendingCheckouts",
+      "CapacitorStorage.pushFallback",
+      "CapacitorStorage.pushRegistration",
+      "CapacitorStorage.shouldUnwrap",
+      "CapacitorStorage.theme",
+      "fl-theme",
+      "font-size",
+      "theme"
+    ],
+    "headers": {
+      "content-security-policy": null,
+      "strict-transport-security": "max-age=63072000",
+      "referrer-policy": null,
+      "permissions-policy": null,
+      "x-frame-options": null
+    }
+  },
+  "policy": {
+    "source": "https://flotilla.social/privacy",
+    "status": 200,
+    "stated": null,
+    "chars": 6373,
+    "text": "(see 2026-12-23-privacy.txt)"
+  }
+}
