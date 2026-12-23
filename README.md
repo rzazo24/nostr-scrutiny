@@ -26,7 +26,7 @@ Disclosure: Quill is made by the author of Nostr Scrutiny; it goes through the s
 
 1. `clients/<client>.json` lists where to look: the website, the App Store and Google Play ids, the repository, the privacy policy.
 2. `npm run collect <client>` gathers what can be checked and writes it, dated, to `data/<client>/<date>.json` (the privacy policy is kept word for word next to it):
-   - **App Store** (Apple's lookup API) and **Google Play** (the listing and its Data safety page): who publishes the app, contact details, what the developer declares about data;
+   - **App Store** (Apple's lookup API) and **Google Play** (the listing and its Data safety page): who publishes the app (name, email and country; no street address or phone number), what the developer declares about data;
    - **the repository**: licence, last commit, latest release;
    - **the web app**, opened in a real browser as a first-time visitor: other sites it talks to, the relays it connects to, cookies, storage and security headers;
    - **NIP-89**: the app's own announcement on Nostr, if any.

@@ -26,7 +26,7 @@ Las fichas están en inglés. Transparencia: Quill lo hace el autor de Nostr Scr
 
 1. `clients/<cliente>.json` dice dónde mirar: la web, los identificadores de App Store y Google Play, el repositorio, la política de privacidad.
 2. `npm run collect <cliente>` reúne lo que se puede comprobar y lo guarda, con fecha, en `data/<cliente>/<fecha>.json` (la política de privacidad se guarda literal al lado):
-   - **App Store** (la API de búsqueda de Apple) y **Google Play** (la ficha y su página de Seguridad de los datos): quién publica la app, datos de contacto, qué declara sobre los datos;
+   - **App Store** (la API de búsqueda de Apple) y **Google Play** (la ficha y su página de Seguridad de los datos): quién publica la app (nombre, correo y país; ni dirección ni teléfono), qué declara sobre los datos;
    - **el repositorio**: licencia, último commit, última versión publicada;
    - **la web**, abierta en un navegador real como visitante nuevo: con qué otros sitios habla, a qué relés se conecta, cookies, almacenamiento y cabeceras de seguridad;
    - **NIP-89**: el anuncio de la propia app en Nostr, si lo tiene.

@@ -1,15 +1,14 @@
 // Google Play: the listing and its "Data safety" page, read as text in a real browser (the pages are built by script).
-// Only facts as the store shows them: who the developer is, their contact details, and what the developer declares about data.
-// "About the developer" (hidden behind a toggle, so read from the HTML): the legal name, email, postal address and phone the store shows.
-// Kept in the collected data as published; a fact sheet names the entity and the city, never a street or a phone number.
+// Only facts as the store shows them: who the developer is, and what the developer declares about data.
+// "About the developer" (hidden behind a toggle, so read from the HTML): the legal name, email and country the store shows.
+// The street address and the phone number are not collected: for many developers they are a home's, and data/ is public.
 export function aboutDeveloper(html) {
   const block = (html.split('About the developer</div>')[1]?.split('</div></div>')[0] ?? '') + '</div>' // the split eats the last entry's closing tag
   const parts = [...block.matchAll(/<div[^>]*>([^<]+)<\/div>/g)].map((m) => m[1].replace(/\\n/g, '\n').trim()).filter(Boolean)
   return {
     legalName: parts[0] ?? null,
     email: parts.find((x) => /^[^\s@]+@[^\s@]+$/.test(x)) ?? null,
-    address: parts.find((x) => x.includes('\n')) ?? null,
-    phone: parts.find((x) => /^\+?[\d\s().-]{7,}$/.test(x)) ?? null,
+    country: parts.find((x) => x.includes('\n'))?.split('\n').at(-1).trim() ?? null,
   }
 }
 const lines = (t) => t.split('\n').map((l) => l.trim()).filter(Boolean)
