@@ -1,6 +1,6 @@
 # Amber — Nostr Scrutiny fact sheet
 
-*Checked on 2026-11-27. Facts and sources only: no score, no verdict.*
+*Checked on 2026-11-27 (NIP-89 line corrected 2026-12-24). Facts and sources only: no score, no verdict.*
 
 **What it is:** a **signer**, not a client: an Android app (with a desktop version for Windows, macOS and Linux) that keeps the Nostr private key in one place and signs for other apps, either on the same phone (NIP-55) or remotely as a NIP-46 "bunker". Several apps reviewed here rely on it (T-Bone, Postilla, White Noise, Ditto, Divine). [Repository](https://github.com/greenart7c3/Amber)
 
@@ -8,7 +8,7 @@
 
 - An individual developer, the GitHub account **greenart7c3**. No company, no website.
 - **Distribution: not on Google Play.** GitHub releases, **F-Droid** (version 6.6.9), Zapstore and Obtainium.
-- No NIP-89 app announcement (kind 31990) was found on four large relays.
+- A NIP-89 app announcement (kind 31990) was found, published 2023-09-04, signed by greenart7c3. It was on relay.ditto.pub. *(Corrected on 2026-12-24: an earlier check did not ask that relay.)*
 - **No privacy policy was found.**
 
 ## Your keys
@@ -50,3 +50,4 @@
 - Release v6.6.9 with its signed manifest: https://github.com/greenart7c3/Amber/releases/tag/v6.6.9
 - F-Droid: https://f-droid.org/packages/com.greenart7c3.nostrsigner/
 - Collected data: `data/amber/2026-11-27.json` in the Nostr Scrutiny repository
+- NIP-89 announcements, checked again on 2026-12-24: `data/nip89-2026-12-24.json` in the Nostr Scrutiny repository

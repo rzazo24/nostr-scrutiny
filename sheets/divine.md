@@ -1,6 +1,6 @@
 # Divine — Nostr Scrutiny fact sheet
 
-*Checked on 2026-11-22 (updated 2026-12-22). Facts and sources only: no score, no verdict.*
+*Checked on 2026-11-22 (updated 2026-12-22; NIP-89 line corrected 2026-12-24). Facts and sources only: no score, no verdict.*
 
 **What it is:** a short-video app on Nostr, a revival of Vine (it also shows the old Vine archive), for iPhone, Android and the web (divine.video). Its relay, relay.divine.video, was in **7.6%** of the relay lists updated between 12 and 19 November 2026 in a count of 15,453 accounts. [divine.video](https://divine.video)
 
@@ -8,7 +8,7 @@
 
 - The privacy policy names **Verse Communications PBC dba Divine**, in the United States (Oregon address). The App Store seller is **Verse Communications, Inc.**; on Google Play the developer is "Verse Communication PBC" and the legal name "Verse Communications, Inc.". [Privacy policy](https://divine.video/privacy)
 - **Distribution:** App Store (version 1.0.38 as of 2026-12-22, first released 2026-04-29, 4.2 stars from 185 ratings) and Google Play (updated 2026-12-20); the web app at divine.video.
-- No NIP-89 app announcement (kind 31990) was found on four large relays.
+- No NIP-89 app announcement (kind 31990) by the project was found, only one published by someone else (2025-11-21). *(Checked again on 2026-12-24 on more relays.)*
 
 ## Your keys
 
@@ -77,3 +77,4 @@ Opened as a first-time visitor (divine.video, the web app), with nothing clicked
 - Repositories: https://github.com/divinevideo/divine-mobile (commit `a463fc7`: `mobile/pubspec.yaml`, `mobile/lib/providers/analytics_providers.dart`, `mobile/lib/services/analytics_service.dart`, `mobile/lib/services/crash_reporting_service.dart`, `mobile/lib/services/view_event_publisher.dart`, `mobile/lib/services/geo_blocking_service.dart`, `mobile/lib/screens/settings/privacy_settings_screen.dart`, `mobile/lib/providers/auth_providers.dart`), https://github.com/divinevideo/keycast, https://github.com/divinevideo/divine-web (commit `7072afa`: `src/lib/sentry.ts`, `src/components/SentryUserSync.tsx`)
 - Relay-list count of 2026-11-19 (NIP-65 lists on purplepag.es), published on Nostr
 - Collected data: `data/divine/2026-11-22.json` and `data/divine/2026-12-22.json` in the Nostr Scrutiny repository
+- NIP-89 announcements, checked again on 2026-12-24: `data/nip89-2026-12-24.json` in the Nostr Scrutiny repository

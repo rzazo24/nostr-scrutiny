@@ -1,6 +1,6 @@
 # Jumble — Nostr Scrutiny fact sheet
 
-*Checked on 2026-12-06 (updated 2026-12-22). Facts and sources only: no score, no verdict.*
+*Checked on 2026-12-06 (updated 2026-12-22; NIP-89 line corrected 2026-12-24). Facts and sources only: no score, no verdict.*
 
 **What it is:** a Nostr client "focused on browsing relays": a web app (jumble.social), also packaged for Android, the desktop (Electron) and Flatpak. Its links appear widely across Nostr, and several forks run their own copies. It runs a few services of its own: a paid translation API, a link-preview server, a Blossom media server and a server for "Login with Google". [jumble.social](https://jumble.social), [Repository](https://github.com/CodyTseng/jumble)
 
@@ -8,7 +8,7 @@
 
 - An individual developer, the GitHub account **CodyTseng**. No company.
 - **Distribution:** the web app; Android through **Zapstore** (`zapstore.yaml`; not on Google Play); desktop builds and Flatpak. Latest release **v26.11.2** (2026-11-22).
-- No NIP-89 app announcement (kind 31990) was found on four large relays.
+- A NIP-89 app announcement (kind 31990) was found, published 2025-06-25, for the web, signed by the developer. It was on relay.ditto.pub. *(Corrected on 2026-12-24: an earlier check did not ask that relay.)*
 - **No privacy policy was found** (jumble.social/privacy shows the app's home page).
 
 ## Your keys
@@ -53,3 +53,4 @@ Opened as a first-time visitor (jumble.social, the web app), with nothing clicke
 - Repository: https://github.com/CodyTseng/jumble (commit `c01a91a`: `README.md`, `LICENSE`, `package.json`, `zapstore.yaml`, `src/constants.ts`, `src/services/local-storage.service.ts`, `src/services/web.service.ts`, `src/services/translation.service.ts`)
 - Release v26.11.2: https://github.com/CodyTseng/jumble/releases/tag/v26.11.2
 - Collected data: `data/jumble/2026-12-06.json` and `data/jumble/2026-12-22.json` in the Nostr Scrutiny repository
+- NIP-89 announcements, checked again on 2026-12-24: `data/nip89-2026-12-24.json` in the Nostr Scrutiny repository

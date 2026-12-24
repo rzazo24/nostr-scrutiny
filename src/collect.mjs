@@ -22,7 +22,7 @@ try {
   await Promise.all([
     cfg.appStore ? step('appStore', () => appStore(cfg.appStore)) : null,
     cfg.repo ? step('github', () => github(cfg.repo)) : null,
-    step('nip89', () => nip89(cfg.name, cfg.nip89Pubkey)),
+    step('nip89', () => nip89(cfg.name, cfg.nip89Pubkey, (relay, error) => { out.errors[`nip89 ${relay}`] = error })),
   ])
   if (cfg.play) await step('play', () => play(browser, cfg.play))
   if (cfg.website) await step('web', () => web(browser, cfg.website))

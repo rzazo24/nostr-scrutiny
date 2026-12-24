@@ -1,6 +1,6 @@
 # Gossip — Nostr Scrutiny fact sheet
 
-*Checked on 2026-12-08. Facts and sources only: no score, no verdict.*
+*Checked on 2026-12-08 (NIP-89 line corrected 2026-12-24). Facts and sources only: no score, no verdict.*
 
 **What it is:** a desktop Nostr client for Linux, macOS and Windows, written in Rust with its own graphics (no web technology), and the client the "gossip model" (outbox, NIP-65) was named after: it reads each person you follow from their own relays. Made by **Mike Dilger**. **The README now opens with "THIS REPOSITORY IS IDLE"** and points to a fork. [Repository](https://github.com/mikedilger/gossip)
 
@@ -11,7 +11,7 @@
 - **The fork** ([YGGverse/gossip](https://github.com/YGGverse/gossip)) describes itself as adding "native IPv6 support, I2P features, SOCKS5 proxy settings and more"; last push 2026-11-28. This sheet covers the original only.
 - **Distribution:** GitHub releases (Windows .msi, macOS .dmg, Linux .deb, AppImage and Flatpak file, with a `SHA256sums.txt`), Homebrew (`brew install gossip`, version 0.14.0) and the AUR. Not on Flathub.
 - **The macOS build is not signed by Apple:** "Because I am not an Apple Developer (I didn't like their contract)", macOS may call it damaged; the instructions are to check its SHA-256 sum and let it through. [README.macos.txt](https://github.com/mikedilger/gossip/blob/1640544/docs/README.macos.txt)
-- No NIP-89 app announcement (kind 31990) was found.
+- A NIP-89 app announcement (kind 31990) was found on offchain.pub, published 2025-01-31, signed by a "Gossip Client" account whose profile calls itself the official one; it has no verified address (NIP-05). *(Corrected on 2026-12-24: an earlier check did not ask that relay.)*
 - **No privacy policy was found.**
 
 ## Your keys
@@ -53,3 +53,4 @@
 - Fork: https://github.com/YGGverse/gossip
 - Homebrew: https://formulae.brew.sh/formula/gossip
 - Collected data: `data/gossip/2026-12-08.json` in the Nostr Scrutiny repository
+- NIP-89 announcements, checked again on 2026-12-24: `data/nip89-2026-12-24.json` in the Nostr Scrutiny repository

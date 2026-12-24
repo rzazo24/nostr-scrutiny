@@ -1,6 +1,6 @@
 # Notedeck — Nostr Scrutiny fact sheet
 
-*Checked on 2026-12-16. Facts and sources only: no score, no verdict.*
+*Checked on 2026-12-16 (NIP-89 line corrected 2026-12-24). Facts and sources only: no score, no verdict.*
 
 **What it is:** a multi-column Nostr client ("TweetDeck-style") for desktop (Linux, macOS, Windows) and Android, written in Rust, by the team behind [Damus](damus.html). It includes **Dave**, an AI assistant, and an **updater that reads signed releases from Nostr** (NIP-82). [Repository](https://github.com/damus-io/notedeck)
 
@@ -8,7 +8,7 @@
 
 - **William Casarin** (jb55), Damus's author; the licence names him as copyright holder and the security policy gives his address for reports. [SECURITY.md](https://github.com/damus-io/notedeck/blob/73b4078/SECURITY.md)
 - **Distribution:** GitHub releases. The newest marked as a full release is **v0.4.0 (2025-05-05)**; after it come pre-releases up to **v0.10.0-beta.4 (2026-04-21)**, with installers for Windows, macOS, Linux and an Android APK. The code is at 0.11.0-beta.1. [Releases](https://github.com/damus-io/notedeck/releases)
-- No NIP-89 app announcement (kind 31990) was found.
+- A NIP-89 app announcement (kind 31990) was found on relay.ditto.pub, published 2026-09-17, signed with jb55's earlier key. Since 2026-12-15 that key's profile says it is compromised and points to a new one, the one jb55.com lists. *(Corrected on 2026-12-24: an earlier check did not ask that relay.)*
 - **No privacy policy was found.**
 
 ## Your keys
@@ -44,3 +44,4 @@
 - Repository: https://github.com/damus-io/notedeck (commit `73b4078`: `README.md`, `LICENSE`, `SECURITY.md`, `CLAUDE.md`, `AGENTS.md`, `Cargo.toml`, `crates/notedeck/src/app.rs`, `crates/notedeck/src/storage/account_storage.rs`, `crates/notedeck/src/storage/keyring_store.rs`, `crates/notedeck/src/updater/nostr.rs`, `crates/notedeck/src/account/relay.rs`, `crates/notedeck_chrome/Cargo.toml`, `crates/notedeck_dave/src/config.rs`)
 - Release v0.10.0-beta.4: `notedeck.apk`, signing certificate read with `keytool` (SHA-256 `41:03:BB:D6:…:A3:F9`); repository keystore certificate SHA-256 `A3:03:42:09:…:5F:F1`
 - Collected data: `data/notedeck/2026-12-16.json` in the Nostr Scrutiny repository
+- NIP-89 announcements, checked again on 2026-12-24: `data/nip89-2026-12-24.json` in the Nostr Scrutiny repository

@@ -1,6 +1,6 @@
 # Damus — Nostr Scrutiny fact sheet
 
-*Checked on 2026-10-24. Facts and sources only: no score, no verdict.*
+*Checked on 2026-10-24 (NIP-89 line corrected 2026-12-24). Facts and sources only: no score, no verdict.*
 
 **What it is:** a Nostr client for iPhone, iPad and Mac. There is no web client: damus.io is its website. [damus.io](https://damus.io)
 
@@ -8,7 +8,7 @@
 
 - **App Store:** sold by **Damus Nostr, Inc**. Current version 1.17, of 2026-06-03. [App Store](https://apps.apple.com/us/app/damus/id1628663131)
 - No Google Play listing.
-- No NIP-89 app announcement (kind 31990) was found for Damus on four large relays.
+- A NIP-89 app announcement (kind 31990) was found on relay.ditto.pub, published 2026-09-17 for the web, signed with jb55's earlier key. Since 2026-12-15 that key's profile says it is compromised and points to a new one, the one jb55.com lists. *(Corrected on 2026-12-24: an earlier check did not ask that relay.)*
 
 ## Your keys
 
@@ -40,3 +40,4 @@ From its source code (latest commit, 2026-09-09):
 - Repository: https://github.com/damus-io/damus (settings: `damus/Features/Settings/Models/GlobalSettingsStore.swift`, `enable_sentry_telemetry`, default `false`)
 - Privacy policy: https://damus.io/privacy-policy.txt
 - Collected data: `data/damus/2026-10-24.json` in the Nostr Scrutiny repository
+- NIP-89 announcements, checked again on 2026-12-24: `data/nip89-2026-12-24.json` in the Nostr Scrutiny repository

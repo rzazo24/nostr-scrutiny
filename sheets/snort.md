@@ -1,6 +1,6 @@
 # Snort — Nostr Scrutiny fact sheet
 
-*Checked on 2026-12-18. Facts and sources only: no score, no verdict.*
+*Checked on 2026-12-18 (NIP-89 line corrected 2026-12-24). Facts and sources only: no score, no verdict.*
 
 **What it is:** a Nostr web client at [snort.social](https://snort.social), "a nostr UI built with React aiming for speed and efficiency", one of the long-running ones (repository created in December 2022). Also packaged as an Android app. It includes an AI assistant, "Ask Snort". [Repository](https://github.com/v0l/snort)
 
@@ -8,7 +8,7 @@
 
 - **Kieran** (v0l on GitHub), who made nearly all of this year's commits. No company is named in the repository or the privacy policy.
 - **Distribution:** the web app (with a Tor address), and Android APKs on GitHub releases (latest **v0.5.6, 2026-11-16**); the repository also has a Zapstore configuration. [Releases](https://github.com/v0l/snort/releases)
-- No NIP-89 app announcement (kind 31990) was found.
+- A NIP-89 app announcement (kind 31990) was found, published 2023-06-06, for the web, signed by the official Snort account (`_@snort.social`). It was on relay.ditto.pub. *(Corrected on 2026-12-24: an earlier check did not ask that relay.)*
 
 ## Your keys
 
@@ -65,3 +65,4 @@ All of these were also found in the scripts snort.social serves.
 - Website: https://snort.social (visited 2026-12-18): headers, version and scripts read with plain requests
 - Privacy policy: archived copy of https://data.v0l.io/snort_privacy.html (copy in `data/snort/`)
 - Collected data: `data/snort/2026-12-18.json` and `data/snort/2026-12-18-live.json` in the Nostr Scrutiny repository
+- NIP-89 announcements, checked again on 2026-12-24: `data/nip89-2026-12-24.json` in the Nostr Scrutiny repository

@@ -1,13 +1,13 @@
 # Inkan — Nostr Scrutiny fact sheet
 
-*Checked on 2026-12-21, at its author's invitation. Facts and sources only: no score, no verdict.*
+*Checked on 2026-12-21, at its author's invitation (NIP-89 line corrected 2026-12-24). Facts and sources only: no score, no verdict.*
 
 **What it is:** a Nostr web client at [www.inkan.cc](https://www.inkan.cc) built on [Jumble](jumble.html), whose own addition is **identities that can rotate keys**: a master key delegates signing to other keys through an Ethereum contract, so a leaked signing key can be revoked and replaced without losing the account, and events carry Bitcoin timestamps (OpenTimestamps). Other clients see these identities only if they implement the same rules, proposed as a NIP. [NIP proposal, PR #2578](https://github.com/nostr-protocol/nips/pull/2578)
 
 ## Who is behind it
 
 - **Not named:** the terms and privacy notice speak of "the operator of www.inkan.cc", with contact@inkan.cc. The terms are governed by California law, with courts in San Francisco. The author posts on Nostr as "inkan".
-- No NIP-89 app announcement (kind 31990) was found.
+- A NIP-89 app announcement (kind 31990) was found, published 2026-08-21, for the web, signed by Inkan's own account. It was on relay.ditto.pub and relay.primal.net. *(Corrected on 2026-12-24: an earlier check missed it.)*
 
 ## Your keys
 
@@ -58,3 +58,4 @@ The privacy notice (effective **2026-09-30**) is shown inside the app, under Set
 - NIP proposal: https://github.com/nostr-protocol/nips/pull/2578
 - Privacy notice text extracted from the script: `data/inkan/2026-12-21-privacy-notice.txt`
 - Collected data: `data/inkan/2026-12-21.json` and `data/inkan/2026-12-21-live.json` in the Nostr Scrutiny repository
+- NIP-89 announcements, checked again on 2026-12-24: `data/nip89-2026-12-24.json` in the Nostr Scrutiny repository

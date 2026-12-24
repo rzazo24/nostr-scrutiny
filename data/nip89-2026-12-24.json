@@ -1,0 +1,253 @@
+{
+  "collected": "2026-12-24T16:06:39.774Z",
+  "note": "NIP-89 app announcements (kind 31990) for every client, matched by name. Anyone can announce any app: the pubkey tells who did.",
+  "announcementsRead": {
+    "wss://relay.snort.social": 36,
+    "wss://nostr.mom": 85,
+    "wss://relay.primal.net": 918,
+    "wss://offchain.pub": 106,
+    "wss://nos.lol": 1307,
+    "wss://relay.ditto.pub": 4644
+  },
+  "clients": {
+    "0xchat": [],
+    "alby": [],
+    "amber": [
+      {
+        "id": "1d0fd0ef986bbef9c9f27cbbfddc689e6cd69dfdc1cc244902683c56d830d9a6",
+        "pubkey": "7579076d9aff0a4cfdefa7e2045f2486c7e5d8bc63bfc6b45397233e1bbfcb19",
+        "created": "2023-09-04T14:10:17.000Z",
+        "platforms": [],
+        "relays": [
+          "wss://relay.ditto.pub"
+        ]
+      }
+    ],
+    "amethyst": [
+      {
+        "id": "03a85ddec4395872b601198499ff302c229678fa35d8f37bc09c8dd79008c282",
+        "pubkey": "460c25e682fda7832b52d1f22d3d22b3176d972f60dcdc3212ed8c92ef85065c",
+        "created": "2026-08-31T19:17:19.000Z",
+        "platforms": [
+          "android"
+        ],
+        "relays": [
+          "wss://relay.ditto.pub"
+        ]
+      }
+    ],
+    "coracle": [
+      {
+        "id": "f1e22ad48f7b998591eabeaf0250d7910fc7962f07c098a4ca5f30f85097fb3a",
+        "pubkey": "97c70a44366a6535c145b333f973ea86dfdc2d7a99da618c40c64705ad98e322",
+        "created": "2026-09-16T20:35:24.000Z",
+        "platforms": [
+          "web",
+          "android"
+        ],
+        "relays": [
+          "wss://relay.ditto.pub"
+        ]
+      }
+    ],
+    "damus": [
+      {
+        "id": "ca16268394a391d10d2cab4e81ecea1dd0c4d890879f061f6f610529e33d788f",
+        "pubkey": "32e1827635450ebb3c5a7d12c1f8e7b2b514439ac10a67eef3d9fd9c5c68e245",
+        "created": "2026-09-17T15:49:08.000Z",
+        "platforms": [
+          "web"
+        ],
+        "relays": [
+          "wss://relay.ditto.pub"
+        ]
+      }
+    ],
+    "ditto": [
+      {
+        "id": "60ec119db0c4c7a34570d6464897059a867f7094a91f6a0d5775831c76049e19",
+        "pubkey": "781a1527055f74c1f70230f10384609b34548f8ab6a0a6caa74025827f9fdae5",
+        "created": "2026-04-03T20:33:47.000Z",
+        "platforms": [],
+        "relays": [
+          "wss://relay.ditto.pub",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "id": "69141fbed7542f09e09813b09857fe3cea0f48050fa764bd1d8376de21de222e",
+        "pubkey": "15b68d319a088a9b0c6853d2232aff0d69c8c58f0dccceabfb9a82bd4fd19c58",
+        "created": "2026-08-30T03:15:19.000Z",
+        "platforms": [
+          "web"
+        ],
+        "relays": [
+          "wss://relay.ditto.pub"
+        ]
+      }
+    ],
+    "divine": [
+      {
+        "id": "7805ba48652bb2cd00b9e35b482571d0391ddb070a55f4ec6856f85e59e6e406",
+        "pubkey": "b22b06b051fd5232966a9344a634d956c3dc33a7f5ecdcad9ed11ddc4120a7f2",
+        "created": "2025-11-21T20:49:21.000Z",
+        "platforms": [],
+        "relays": [
+          "wss://relay.ditto.pub"
+        ]
+      }
+    ],
+    "flotilla": [
+      {
+        "id": "3fd331ff406ddaac428a8fcbf4d7bfb2578ffe7cc10bbefe9bcd00edbc5ad569",
+        "pubkey": "97c70a44366a6535c145b333f973ea86dfdc2d7a99da618c40c64705ad98e322",
+        "created": "2026-09-16T20:40:50.000Z",
+        "platforms": [
+          "android",
+          "ios",
+          "web"
+        ],
+        "relays": [
+          "wss://relay.ditto.pub"
+        ]
+      }
+    ],
+    "gossip": [
+      {
+        "id": "d65dc5db78ec963fb4b669160ade4c0154bbaca89eeb3e487a6e6a19e26732a9",
+        "pubkey": "39647228efddf22f84a7ce36d111b378ce5f3d15b8401347855e04b24c8e4e04",
+        "created": "2025-01-31T01:01:01.000Z",
+        "platforms": [],
+        "relays": [
+          "wss://offchain.pub"
+        ]
+      }
+    ],
+    "inkan": [
+      {
+        "id": "cb33876173811943105d5bc2a3c6ee4dfe710a17d3b04e42073f033889d4e05a",
+        "pubkey": "d1a61498f4b1dc26df0becd1a3e9e88f355fb614b771e8b5b277d0ff99a82a23",
+        "created": "2026-08-21T15:59:48.000Z",
+        "platforms": [
+          "web"
+        ],
+        "relays": [
+          "wss://relay.ditto.pub",
+          "wss://relay.primal.net"
+        ]
+      }
+    ],
+    "iris": [
+      {
+        "id": "4bc21df6efe428ba7bfbb88aaa20e96a6cd67af0277ea172bde7f96b34371825",
+        "pubkey": "3356de61b39647931ce8b2140b2bab837e0810c0ef515bbe92de0248040b8bdd",
+        "created": "2023-09-03T13:37:33.000Z",
+        "platforms": [
+          "web"
+        ],
+        "relays": [
+          "wss://relay.ditto.pub"
+        ]
+      }
+    ],
+    "jumble": [
+      {
+        "id": "ac57ee9b8d6c92b53a935054e44a2d0ec437c3627e4827663b0f5f1321e90599",
+        "pubkey": "8125b911ed0e94dbe3008a0be48cfe5cd0c0b05923cfff917ae7e87da8400883",
+        "created": "2025-06-25T01:37:02.000Z",
+        "platforms": [
+          "web"
+        ],
+        "relays": [
+          "wss://relay.ditto.pub"
+        ]
+      },
+      {
+        "id": "ea61d47277c2b9ff02294b63d5a2851fbe247fd807e4dd0fc58ea89596e64568",
+        "pubkey": "dbb19ae0e0ea853289c54c7ca810782b61306c848cad8d8416174597c3f22d5a",
+        "created": "2024-12-13T10:16:31.000Z",
+        "platforms": [
+          "web"
+        ],
+        "relays": [
+          "wss://relay.ditto.pub"
+        ]
+      }
+    ],
+    "keychat": [],
+    "nos2x-fox": [],
+    "nos2x": [],
+    "nostr-vault": [],
+    "nostrich": [],
+    "nostrudel": [
+      {
+        "id": "62a86406bf62edff86c1fc40ed375b30a3568505603d4d701ac51621d7993b78",
+        "pubkey": "266815e0c9210dfa324c6cba3573b14bee49da4209a9456f9484e5106cd408a5",
+        "created": "2025-05-26T20:24:17.000Z",
+        "platforms": [
+          "web"
+        ],
+        "relays": [
+          "wss://relay.ditto.pub",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "id": "cb20fa2ba5731a93af2f3add0a3e2620646b451d870bce0c203c119cc123b94c",
+        "pubkey": "ffca54e078fd9884a745d70eb0159c0b8a9e7d383a4906a7484b83ebf6101dd5",
+        "created": "2024-12-31T06:17:57.000Z",
+        "platforms": [],
+        "relays": [
+          "wss://relay.ditto.pub"
+        ]
+      }
+    ],
+    "nostur": [],
+    "notedeck": [
+      {
+        "id": "0d3d7a6b5910c45cf5dbe8afca50c4fc4127cb14892100401f8122082ef1eefb",
+        "pubkey": "32e1827635450ebb3c5a7d12c1f8e7b2b514439ac10a67eef3d9fd9c5c68e245",
+        "created": "2026-09-17T15:49:09.000Z",
+        "platforms": [],
+        "relays": [
+          "wss://relay.ditto.pub"
+        ]
+      }
+    ],
+    "postilla": [],
+    "primal": [],
+    "quill": [],
+    "sidecar": [],
+    "snort": [
+      {
+        "id": "6301de752fe2f5285a4e1eeb3e69f1d40c014a9fec24d4eafd3c934bc8c86af5",
+        "pubkey": "84de35e2584d2b144aae823c9ed0b0f3deda09648530b93d1a2a146d1dea9864",
+        "created": "2023-06-06T15:13:01.000Z",
+        "platforms": [
+          "web"
+        ],
+        "relays": [
+          "wss://relay.ditto.pub"
+        ]
+      }
+    ],
+    "t-bone": [],
+    "white-noise": [],
+    "yakihonne": [
+      {
+        "id": "3cc9498438980c46b97a7a28b406764bb973e3827ca7b6aaf66a75253fd48064",
+        "pubkey": "20986fb83e775d96d188ca5c9df10ce6d613e0eb7e5768a0f0b12b37cdac21b3",
+        "created": "2025-10-23T01:55:31.000Z",
+        "platforms": [
+          "web",
+          "android",
+          "ios"
+        ],
+        "relays": [
+          "wss://relay.ditto.pub"
+        ]
+      }
+    ],
+    "zapstore": []
+  }
+}

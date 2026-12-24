@@ -1,6 +1,6 @@
 # Flotilla — Nostr Scrutiny fact sheet
 
-*Checked on 2026-12-23. Facts and sources only: no score, no verdict.*
+*Checked on 2026-12-23 (NIP-89 line corrected 2026-12-24). Facts and sources only: no score, no verdict.*
 
 **What it is:** a Discord-like Nostr client for communities ("spaces"), where each space is a relay (NIP-29 groups), with chat rooms, threads, calendars, direct messages, and voice and video calls. Web, Android, iPhone and desktop. [flotilla.social](https://flotilla.social), [Repository](https://gitea.coracle.social/coracle/flotilla)
 
@@ -9,7 +9,7 @@
 - **Coracle Social LLC** (Idaho, United States) on the App Store, Google Play and in the terms of service. The code's author is **Jon Staab** (hodlbod), who also makes [Coracle](coracle.html). [App Store](https://apps.apple.com/us/app/flotilla-chat/id6741344107), [Google Play](https://play.google.com/store/apps/details?id=social.flotilla), [Terms](https://flotilla.social/terms)
 - **It is a paid service too:** the same company hosts spaces, free or from $5 a month, and sells branded versions of the app. The app can also be self-hosted. [Pricing](https://flotilla.social/pricing)
 - **Distribution:** web app, App Store, Google Play, Zapstore, and installers for Linux, macOS and Windows on GitHub. An F-Droid build is prepared in the repository, but the app was not found on F-Droid.
-- No NIP-89 app announcement (kind 31990) was found.
+- A NIP-89 app announcement (kind 31990) was found, published 2026-09-16, for the web, Android, iOS and desktop, signed by hodlbod. It was on relay.ditto.pub. *(Corrected on 2026-12-24: an earlier check did not ask that relay.)*
 
 ## Your keys
 
@@ -76,3 +76,4 @@ Opened as a first-time visitor (app.flotilla.social), with nothing clicked, for 
 - Repository: https://gitea.coracle.social/coracle/flotilla (release 1.17.0, commit `0ab1bf4`, also on https://github.com/coracle-social/flotilla)
 - Servers' code: https://github.com/coracle-social/dufflepud (`ec45de9`), https://github.com/coracle-social/nps (`25e7538`), https://github.com/coracle-social/npb (`c47fa66`), https://github.com/coracle-social/pomade (`0cb90be`)
 - Collected data: `data/flotilla/2026-12-23.json` in the Nostr Scrutiny repository
+- NIP-89 announcements, checked again on 2026-12-24: `data/nip89-2026-12-24.json` in the Nostr Scrutiny repository

@@ -1,6 +1,6 @@
 # Ditto — Nostr Scrutiny fact sheet
 
-*Checked on 2026-11-22 (updated 2026-11-23 and 2026-12-22). Facts and sources only: no score, no verdict.*
+*Checked on 2026-11-22 (updated 2026-11-23 and 2026-12-22; NIP-89 line corrected 2026-12-24). Facts and sources only: no score, no verdict.*
 
 > **Update 2026-11-23:** after this sheet was published, Ditto's developer answered on Nostr and changed three things the same day, all in **version 2.46.7** (released 2026-11-23) and a new privacy policy: Sentry crash reporting was removed from the code; the policy now names the relays Ditto runs; and a pasted key can be locked behind a password (NIP-49) on the web, with more prompts to use a signer. The store apps may take a few days to reach 2.46.7. The findings below are kept with what was true on 2026-11-22 and what changed.
 
@@ -10,7 +10,7 @@
 
 - **Soapbox Technology LLC**, the seller on the App Store and the developer and legal name on Google Play. The privacy policy names no company and points to soapbox.pub for contact. [Privacy policy](https://ditto.pub/privacy)
 - **Distribution:** App Store (version 2.46.14 as of 2026-12-22, first released 2026-04-15), Google Play (updated 2026-12-21) and the web app.
-- No NIP-89 app announcement (kind 31990) was found on four large relays.
+- A NIP-89 app announcement (kind 31990) was found, published 2026-04-03, signed by the Soapbox team (`_@soapbox.pub`). It was on relay.ditto.pub and relay.primal.net. *(Corrected on 2026-12-24: an earlier check missed it.)*
 
 ## Your keys
 
@@ -69,3 +69,4 @@ Opened as a first-time visitor (ditto.pub, the web app), with nothing clicked, f
 - Served web code of ditto.pub on 2026-11-22 (`/assets/index-BnnyM71a.js`: empty Sentry address)
 - Relay-list count of 2026-11-19 (NIP-65 lists on purplepag.es), published on Nostr
 - Collected data: `data/ditto/2026-11-22.json` and `data/ditto/2026-12-22.json` in the Nostr Scrutiny repository
+- NIP-89 announcements, checked again on 2026-12-24: `data/nip89-2026-12-24.json` in the Nostr Scrutiny repository

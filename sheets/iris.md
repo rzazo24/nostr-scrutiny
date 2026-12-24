@@ -1,6 +1,6 @@
 # Iris — Nostr Scrutiny fact sheet
 
-*Checked on 2026-12-12 (updated 2026-12-22). Facts and sources only: no score, no verdict.*
+*Checked on 2026-12-12 (updated 2026-12-22; NIP-89 line corrected 2026-12-24). Facts and sources only: no score, no verdict.*
 
 **What it is:** a Nostr web client, "Iris social" at [social.iris.to](https://social.iris.to), part of a set of apps under [iris.to](https://iris.to) ("Iris: The Freedom Toolkit": social, chat, market, meet). Its author describes a home feed ranked in the browser: it "starts with recent posts from people you follow and posts they like or repost, then uses an on-device linear model to rank posts based on your reading and interactions". [Repository](https://github.com/irislib/iris-client)
 
@@ -8,7 +8,7 @@
 
 - **Martti Malmi** (Sirius on Nostr), through the GitHub organisation **irislib**. No company is named on the site.
 - **Distribution:** the web app; desktop apps for Windows, macOS and Linux as GitHub releases (latest **app-v2.3.1, 2025-11-03**).
-- No NIP-89 app announcement (kind 31990) was found.
+- No NIP-89 app announcement (kind 31990) by the project was found, only one published by someone else (2023-09-03). *(Checked again on 2026-12-24 on more relays.)*
 - **No privacy policy could be read:** iris.to/privacy redirects to an "old" page of the app that shows no text without running it.
 
 ## Your keys
@@ -55,3 +55,4 @@ Opened as a first-time visitor (social.iris.to), with nothing clicked, for 8 sec
 - Releases: https://github.com/irislib/iris-client/releases
 - The author's note on the ranked feed (Nostr, 2026-12-10)
 - Collected data: `data/iris/2026-12-12.json` and `data/iris/2026-12-22.json` in the Nostr Scrutiny repository
+- NIP-89 announcements, checked again on 2026-12-24: `data/nip89-2026-12-24.json` in the Nostr Scrutiny repository
