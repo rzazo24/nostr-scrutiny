@@ -1,0 +1,121 @@
+{
+  "client": "bitchat",
+  "collected": "2026-12-27T10:38:23.868Z",
+  "config": {
+    "name": "bitchat",
+    "website": "https://bitchat.free",
+    "appStore": "6748219622",
+    "play": "com.bitchat.droid",
+    "repo": "permissionlesstech/bitchat",
+    "privacyPolicy": "https://github.com/permissionlesstech/bitchat/blob/main/PRIVACY_POLICY.md",
+    "note": "Bluetooth mesh messenger that also uses Nostr relays: location channels by geohash and private messages between mutual favourites. Only its Nostr part is covered here."
+  },
+  "errors": {},
+  "appStore": {
+    "found": true,
+    "source": "https://apps.apple.com/us/app/bitchat-mesh/id6748219622?uo=4",
+    "name": "bitchat mesh",
+    "seller": "permissionless tech, llc",
+    "developer": "permissionless tech, llc",
+    "sellerUrl": "http://bitchat.free",
+    "version": "2.2.3",
+    "versionDate": "2026-12-20T17:26:40Z",
+    "firstRelease": "2025-07-28T07:00:00Z",
+    "rating": 4.65699,
+    "ratings": 551
+  },
+  "github": {
+    "found": true,
+    "source": "https://github.com/permissionlesstech/bitchat",
+    "license": "Unlicense",
+    "archived": false,
+    "created": "2025-07-04T14:34:38Z",
+    "lastPush": "2026-12-26T00:15:56Z",
+    "lastCommit": "2026-12-25T06:57:32Z",
+    "latestRelease": {
+      "tag": "v2.2.3",
+      "date": "2026-12-20T01:27:18Z",
+      "url": "https://github.com/permissionlesstech/bitchat/releases/tag/v2.2.3"
+    },
+    "stars": 37425
+  },
+  "nip89": [],
+  "play": {
+    "found": true,
+    "source": "https://play.google.com/store/apps/details?id=com.bitchat.droid&hl=en&gl=us",
+    "name": "google_logo Play",
+    "developer": "Verse Communication PBC",
+    "updated": "Oct 28, 2026",
+    "legalName": "Verse Communications, Inc.",
+    "email": "rabble@verse.app",
+    "country": "United States",
+    "privacyPolicy": "https://github.com/permissionlesstech/bitchat-android/blob/main/PRIVACY_POLICY.md",
+    "dataSafety": {
+      "source": "https://play.google.com/store/apps/datasafety?id=com.bitchat.droid&hl=en&gl=us",
+      "text": [
+        "google_logo Play",
+        "Games",
+        "Apps",
+        "Movies & TV",
+        "Books",
+        "Kids",
+        "Shop devices",
+        "search",
+        "help_outline",
+        "bitchat",
+        "Verse Communication PBC",
+        "privacy_tip",
+        "The developer has provided this information about how this app collects, shares, and handles your data",
+        "Data safety",
+        "The developer says that this app doesn't collect or share any user data. Learn more about data safety",
+        "No data shared with third parties",
+        "The developer says this app doesn't share user data with other companies or organizations. Learn more about how developers declare sharing.",
+        "No data collected",
+        "The developer says this app doesn’t collect user data",
+        "Google Play",
+        "Play Pass",
+        "Play Points",
+        "Gift cards",
+        "Shop devices",
+        "Redeem",
+        "Refund policy",
+        "Kids & family",
+        "Parent Guide",
+        "Family sharing",
+        "Terms of Service",
+        "Privacy",
+        "About Google Play",
+        "Developers",
+        "Google Store",
+        "United States (English)"
+      ]
+    }
+  },
+  "web": {
+    "source": "https://bitchat.free",
+    "status": 200,
+    "finalUrl": "https://bitchat.free/",
+    "title": "bitchat",
+    "thirdParty": [],
+    "websockets": [],
+    "firstPartyHosts": [
+      "bitchat.free"
+    ],
+    "cookies": [],
+    "localStorageKeys": [],
+    "headers": {
+      "content-security-policy": null,
+      "strict-transport-security": null,
+      "referrer-policy": null,
+      "permissions-policy": null,
+      "x-frame-options": null
+    }
+  },
+  "policy": {
+    "source": "https://github.com/permissionlesstech/bitchat/blob/main/PRIVACY_POLICY.md",
+    "status": 200,
+    "stated": null,
+    "chars": 34856,
+    "text": "(see 2026-12-27-privacy.txt)"
+  }
+}

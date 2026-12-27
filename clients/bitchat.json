@@ -1,0 +1,9 @@
+{
+  "name": "bitchat",
+  "website": "https://bitchat.free",
+  "appStore": "6748219622",
+  "play": "com.bitchat.droid",
+  "repo": "permissionlesstech/bitchat",
+  "privacyPolicy": "https://github.com/permissionlesstech/bitchat/blob/main/PRIVACY_POLICY.md",
+  "note": "Bluetooth mesh messenger that also uses Nostr relays: location channels by geohash and private messages between mutual favourites. Only its Nostr part is covered here."
+}
