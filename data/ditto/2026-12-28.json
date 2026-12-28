@@ -1,0 +1,252 @@
+{
+  "client": "Ditto",
+  "collected": "2026-12-28T11:07:02.565Z",
+  "config": {
+    "name": "Ditto",
+    "website": "https://ditto.pub",
+    "appStore": "6761851821",
+    "play": "pub.ditto.app",
+    "privacyPolicy": "https://ditto.pub/privacy",
+    "note": "Nostr client for iPhone, Android and the web (ditto.pub), by Soapbox Technology LLC. Code on GitLab (gitlab.com/soapbox-pub/ditto), not GitHub, so the repository is checked by hand. Runs relay.ditto.pub.",
+    "policySelector": "main"
+  },
+  "errors": {},
+  "appStore": {
+    "found": true,
+    "source": "https://apps.apple.com/us/app/ditto-fun-social-media/id6761851821?uo=4",
+    "name": "Ditto: Fun Social Media",
+    "seller": "Soapbox Technology LLC",
+    "developer": "Soapbox Technology LLC",
+    "sellerUrl": "https://about.ditto.pub/",
+    "version": "2.46.17",
+    "versionDate": "2026-12-27T15:43:46Z",
+    "firstRelease": "2026-04-15T07:00:00Z",
+    "rating": 5,
+    "ratings": 26
+  },
+  "nip89": [
+    {
+      "id": "69141fbed7542f09e09813b09857fe3cea0f48050fa764bd1d8376de21de222e",
+      "pubkey": "15b68d319a088a9b0c6853d2232aff0d69c8c58f0dccceabfb9a82bd4fd19c58",
+      "created": "2026-08-30T03:15:19.000Z",
+      "name": "Ditto",
+      "website": "https://ditto.pub",
+      "handles": [
+        "1"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "relays": [
+        "wss://relay.ditto.pub"
+      ]
+    },
+    {
+      "id": "60ec119db0c4c7a34570d6464897059a867f7094a91f6a0d5775831c76049e19",
+      "pubkey": "781a1527055f74c1f70230f10384609b34548f8ab6a0a6caa74025827f9fdae5",
+      "created": "2026-04-03T20:33:47.000Z",
+      "name": "Ditto",
+      "website": "https://ditto.pub",
+      "handles": [],
+      "platforms": [],
+      "relays": [
+        "wss://relay.ditto.pub",
+        "wss://relay.primal.net"
+      ]
+    }
+  ],
+  "play": {
+    "found": true,
+    "source": "https://play.google.com/store/apps/details?id=pub.ditto.app&hl=en&gl=us",
+    "name": "google_logo Play",
+    "developer": "Soapbox Technology LLC",
+    "updated": "Dec 27, 2026",
+    "legalName": "Soapbox Technology LLC",
+    "email": "contact@soapbox.pub",
+    "country": "United States",
+    "privacyPolicy": "https://ditto.pub/privacy",
+    "dataSafety": {
+      "source": "https://play.google.com/store/apps/datasafety?id=pub.ditto.app&hl=en&gl=us",
+      "text": [
+        "google_logo Play",
+        "Games",
+        "Apps",
+        "Movies & TV",
+        "Books",
+        "Kids",
+        "Shop devices",
+        "search",
+        "help_outline",
+        "Ditto",
+        "Soapbox Technology LLC",
+        "privacy_tip",
+        "The developer has provided this information about how this app collects, shares, and handles your data",
+        "Data safety",
+        "The developer says that this app doesn't collect or share any user data. Learn more about data safety",
+        "No data shared with third parties",
+        "The developer says this app doesn't share user data with other companies or organizations. Learn more about how developers declare sharing.",
+        "No data collected",
+        "The developer says this app doesn’t collect user data",
+        "Google Play",
+        "Play Pass",
+        "Play Points",
+        "Gift cards",
+        "Shop devices",
+        "Redeem",
+        "Refund policy",
+        "Kids & family",
+        "Parent Guide",
+        "Family sharing",
+        "Terms of Service",
+        "Privacy",
+        "About Google Play",
+        "Developers",
+        "Google Store",
+        "United States (English)"
+      ]
+    }
+  },
+  "web": {
+    "source": "https://ditto.pub",
+    "status": 200,
+    "finalUrl": "https://ditto.pub/",
+    "title": "Ditto",
+    "thirdParty": [
+      {
+        "host": "blossom.primal.net",
+        "requests": 6,
+        "thirdParty": true
+      },
+      {
+        "host": "cosanostr.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "en.wikipedia.org",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "fountain.fm",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "i.nostr.build",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "image.nostr.build",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "imrdaviis.divine.video",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "magnitude.vectorapp.io",
+        "requests": 3,
+        "thirdParty": true
+      },
+      {
+        "host": "media.divine.video",
+        "requests": 3,
+        "thirdParty": true
+      },
+      {
+        "host": "nostr.download",
+        "requests": 6,
+        "thirdParty": true
+      },
+      {
+        "host": "phafe.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "primal.net",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "profilepics.nostur.com",
+        "requests": 2,
+        "thirdParty": true
+      },
+      {
+        "host": "r2a.primal.net",
+        "requests": 6,
+        "thirdParty": true
+      },
+      {
+        "host": "satlantis.io",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "sunami.app",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "team.fanfares.io",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "wavlake.com",
+        "requests": 1,
+        "thirdParty": true
+      },
+      {
+        "host": "www.wikidata.org",
+        "requests": 1,
+        "thirdParty": true
+      }
+    ],
+    "websockets": [
+      {
+        "host": "relay.ditto.pub",
+        "thirdParty": false
+      },
+      {
+        "host": "relay.dreamith.to",
+        "thirdParty": true
+      }
+    ],
+    "firstPartyHosts": [
+      "api.ditto.pub",
+      "blossom.ditto.pub",
+      "ditto.pub"
+    ],
+    "cookies": [],
+    "localStorageKeys": [
+      "audio-minibar-position",
+      "ditto-push-device-key",
+      "ditto-push-vapid",
+      "ditto:app-version",
+      "ditto:curatorNetwork",
+      "ditto:feedSnapshot:1dudui8",
+      "ditto:feedSnapshots",
+      "nostr:login"
+    ],
+    "headers": {
+      "content-security-policy": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; child-src 'self' blob:; style-src 'self' 'unsafe-inline'; frame-src 'self' blob: https:; object-src blob:; font-src 'self' https: data:; base-uri 'self'; form-action 'self'; manifest-src 'self'; connect-src 'self' blob: https: wss:; img-src 'self' data: blob: https:; media-src 'self' blob: https:",
+      "strict-transport-security": null,
+      "referrer-policy": null,
+      "permissions-policy": null,
+      "x-frame-options": null
+    }
+  },
+  "policy": {
+    "source": "https://ditto.pub/privacy",
+    "status": 200,
+    "stated": "November 23, 2026",
+    "chars": 3981,
+    "text": "(see 2026-12-28-privacy.txt)"
+  }
+}

@@ -8,7 +8,7 @@ export function aboutDeveloper(html) {
   return {
     legalName: parts[0] ?? null,
     email: parts.find((x) => /^[^\s@]+@[^\s@]+$/.test(x)) ?? null,
-    country: parts.find((x) => x.includes('\n'))?.split('\n').at(-1).trim() ?? null,
+    country: parts.find((x) => x.includes('\n'))?.split('\n').at(-1).replace(/\S*\d\S*/g, '').trim() || null, // some countries put the postcode on this line
   }
 }
 const lines = (t) => t.split('\n').map((l) => l.trim()).filter(Boolean)

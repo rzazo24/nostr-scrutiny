@@ -1,6 +1,6 @@
 # Quill — Nostr Scrutiny fact sheet
 
-*Checked on 2026-10-25 (updated 2026-11-19 and 2026-12-22). Facts and sources only: no score, no verdict.*
+*Checked on 2026-10-25 (updated 2026-11-19, 2026-12-22 and 2026-12-28). Facts and sources only: no score, no verdict.*
 *Disclosure: Quill is made by the same person who publishes Nostr Scrutiny. It goes through exactly the same checks as any other client.*
 
 **What it is:** a text-first Nostr client that runs in the browser and can be installed as a web app (PWA). No App Store or Google Play listing. [quill.hivescope.xyz](https://quill.hivescope.xyz)
@@ -22,12 +22,12 @@
 
 ## Code
 
-- Open source, **MIT** licence. Last commit: 2026-12-20.
+- Open source, **MIT** licence. Last commit: 2026-12-28.
 - No tagged releases. The site is deployed by its author from that repository; from the outside there is no way to prove that what the server sends is exactly a given commit.
 
 ## Privacy: what the policy says
 
-The policy (dated 2026-12-06) says, among other things, that Quill never sees the private key; settings, drafts, saved notes and wallet connections stay in the browser; the web server keeps no access log; the picture proxy keeps small copies for 7 days and logs only the site of a picture that fails; the Pick of the day is made by Claude from public notes without data about the reader; Quill sets no cookies and uses no analytics; and photos, off by default, go from the browser to a Blossom server, never to Quill's. It also says that relay.hivescope.xyz, one of the default relays, is run by the same person. Since the 2026-12-06 version it also describes the two items marked with that date below.
+The policy (dated 2026-12-22) says, among other things, that Quill never sees the private key; settings, drafts, saved notes and wallet connections stay in the browser; the web server keeps no access log; the picture proxy keeps small copies for 7 days and logs only the site of a picture that fails; the Pick of the day is made by Claude from public notes without data about the reader; Quill sets no cookies and uses no analytics; and photos, off by default, go from the browser to a Blossom server, never to Quill's. It also says that relay.hivescope.xyz, one of the default relays, is run by the same person. Since the 2026-12-06 version it also describes the two items marked with that date below. A paragraph added on 2026-12-22 (the page kept its old date, 2026-12-06, until 2026-12-28) says that Quill also keeps in the browser public profiles and follow lists already read from the relays; they are deleted on signing out, and any unused for 30 days are deleted too.
 
 ## Privacy: what the web app does
 
@@ -62,5 +62,5 @@ From its source code and server configuration (not visible to a visitor):
 
 - Repository: https://github.com/rzazo24/quill
 - Web app: https://quill.hivescope.xyz
-- Privacy policy: https://quill.hivescope.xyz/privacy.html (copies up to 2026-12-22 in `data/quill/`)
-- Collected data: `data/quill/2026-10-25.json` and `data/quill/2026-12-22.json` in the Nostr Scrutiny repository
+- Privacy policy: https://quill.hivescope.xyz/privacy.html (copies up to 2026-12-28 in `data/quill/`)
+- Collected data: `data/quill/2026-10-25.json`, `data/quill/2026-12-22.json` and `data/quill/2026-12-28.json` in the Nostr Scrutiny repository

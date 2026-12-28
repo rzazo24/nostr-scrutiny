@@ -1,0 +1,55 @@
+{
+  "client": "Sidecar",
+  "collected": "2026-12-28T11:06:04.967Z",
+  "config": {
+    "name": "Sidecar",
+    "website": "https://sidecar.top",
+    "repo": "dmnyc/sidecar",
+    "privacyPolicy": "https://sidecar.top/privacy",
+    "note": "Browser extension (Chrome and Firefox): a NIP-07 signer that keeps keys in the browser, encrypted behind a PIN, with a Lightning wallet (NWC), a composer and a livestream player. No NIP-46."
+  },
+  "errors": {},
+  "github": {
+    "found": true,
+    "source": "https://github.com/dmnyc/sidecar",
+    "license": null,
+    "archived": false,
+    "created": "2026-06-18T04:01:37Z",
+    "lastPush": "2026-12-28T06:25:37Z",
+    "lastCommit": "2026-12-28T04:50:31Z",
+    "latestRelease": {
+      "tag": "v1.22.2",
+      "date": "2026-12-28T04:25:19Z",
+      "url": "https://github.com/dmnyc/sidecar/releases/tag/v1.22.2"
+    },
+    "stars": 18
+  },
+  "nip89": [],
+  "web": {
+    "source": "https://sidecar.top",
+    "status": 200,
+    "finalUrl": "https://sidecar.top/",
+    "title": "A Classy Nostr Signer — Sidecar",
+    "thirdParty": [],
+    "websockets": [],
+    "firstPartyHosts": [
+      "sidecar.top"
+    ],
+    "cookies": [],
+    "localStorageKeys": [],
+    "headers": {
+      "content-security-policy": null,
+      "strict-transport-security": null,
+      "referrer-policy": null,
+      "permissions-policy": null,
+      "x-frame-options": null
+    }
+  },
+  "policy": {
+    "source": "https://sidecar.top/privacy",
+    "status": 200,
+    "stated": "2026-12-27",
+    "chars": 19728,
+    "text": "(see 2026-12-28-privacy.txt)"
+  }
+}

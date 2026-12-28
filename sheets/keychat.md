@@ -1,6 +1,6 @@
 # Keychat — Nostr Scrutiny fact sheet
 
-*Checked on 2026-12-20. Facts and sources only: no score, no verdict.*
+*Checked on 2026-12-20 (website checked again 2026-12-28). Facts and sources only: no score, no verdict.*
 
 **What it is:** a messenger that carries Signal-protocol (one-to-one) and MLS (groups) encrypted messages over Nostr relays, with a Bitcoin wallet (Cashu ecash, Lightning, Nostr Wallet Connect) and a built-in browser for "mini apps". It changes sending and receiving addresses "for nearly every message" and pays relays per message with ecash "stamps". For iPhone, Android, macOS, Windows and Linux; it now calls itself a "super app for humans and agents". [Repository](https://github.com/keychat-io/keychat-app), [keychat.io](https://www.keychat.io)
 
@@ -42,7 +42,7 @@ The policy (effective **2025-03-11**) says the app "does not obtain any informat
 
 ## Privacy: what the website does
 
-Opened as a first-time visitor (keychat.io, the website, not the app), with nothing clicked, for 8 seconds: fonts from Google Fonts and a script from cdn.jsdelivr.net. No cookies. Security headers: HSTS and `X-Frame-Options: DENY`; no Content-Security-Policy.
+Opened as a first-time visitor (keychat.io, the website, not the app), with nothing clicked, for 8 seconds: fonts from Google Fonts and a script from cdn.jsdelivr.net. No cookies. Security headers: HSTS and `X-Frame-Options: DENY`; no Content-Security-Policy. On 2026-12-28, with the site redesigned: no other sites contacted, no cookies, `X-Frame-Options: DENY` but **no HSTS**.
 
 ## Where the sources differ
 
@@ -61,4 +61,4 @@ Opened as a first-time visitor (keychat.io, the website, not the app), with noth
 - relay.keychat.io relay information (NIP-11), read 2026-12-20 (copy in `data/keychat/`)
 - App Store: https://apps.apple.com/us/app/keychat-io/id6447493752; Google Play: https://play.google.com/store/apps/details?id=com.keychat.io and its data-safety page (visited 2026-12-20)
 - Privacy policy: https://www.keychat.io/assets/privacy.html (copy of 2026-12-20 in `data/keychat/`)
-- Collected data: `data/keychat/2026-12-20.json` in the Nostr Scrutiny repository
+- Collected data: `data/keychat/2026-12-20.json` and `data/keychat/2026-12-28.json` in the Nostr Scrutiny repository
